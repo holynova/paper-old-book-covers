@@ -1,0 +1,5450 @@
+{
+  "version": 1,
+  "generatedBy": "image-gallery-template",
+  "processingSignature": "{\"pipeline\":1,\"widths\":{\"thumb\":[480,768],\"detail\":[960,1440,1920,2560]},\"quality\":{\"avif\":55,\"webp\":78,\"jpeg\":84}}",
+  "collections": [
+    "works"
+  ],
+  "images": [
+    {
+      "id": "image-三国演义",
+      "slug": "三国演义",
+      "source": "三国演义.png",
+      "sourceHash": "52aae2617be6416a0969fa838a1ead8ec0b12bb1c6fd83e588a41c2dea3a36fc",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《三国演义》文学封面设计作品",
+      "caption": "三国演义",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEDAgX/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEAMQAAAB5u5ljyA1UJG0WcArhZl//8QAHBAAAwACAwEAAAAAAAAAAAAAAAERAhASEzAx/9oACAEBAAEFAkqdeQ1NUr8GqcdUqv3OOlFr/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAwEBPwFf/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAGxAAAQQDAAAAAAAAAAAAAAAAAAEQIGEhMDH/2gAIAQEABj8CFoy/dtS//8QAHxAAAQQCAgMAAAAAAAAAAAAAAQARITEQQSBRYYGR/9oACAEBAAE/ISFCIARFHMoxthCr7deZ9RJNl8Nw9K5vCiyYDpRHhMe1yJDjafBgsKe1/9oADAMBAAIAAwAAABA5qZpGX//EABcRAAMBAAAAAAAAAAAAAAAAAAARICH/2gAIAQMBAT8QhmI//8QAFxEAAwEAAAAAAAAAAAAAAAAAABEhEP/aAAgBAgEBPxC6xFP/xAAeEAEAAwEAAwADAAAAAAAAAAABABEhMUFRYRCBof/aAAgBAQABPxAcVta1hcKD0CY+uhofcGCHQHhTBMXpbY6LIK1uHY90xEd/AbPPhOiUuy3T+x1FZHI/RIVFBWvphl2GE0qUi9XzzFD2WqlxjuUc8NS20pPrP//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/三国演义/thumb-480.avif",
+              "format": "avif",
+              "bytes": 16313
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/三国演义/thumb-768.avif",
+              "format": "avif",
+              "bytes": 42627
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/三国演义/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 78154
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/三国演义/thumb-480.webp",
+              "format": "webp",
+              "bytes": 19582
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/三国演义/thumb-768.webp",
+              "format": "webp",
+              "bytes": 53854
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/三国演义/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 107546
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/三国演义/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 32996
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/三国演义/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 87662
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/三国演义/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 162383
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/三国演义/detail-960.avif",
+              "format": "avif",
+              "bytes": 69007
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/三国演义/detail-1024.avif",
+              "format": "avif",
+              "bytes": 78154
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/三国演义/detail-960.webp",
+              "format": "webp",
+              "bytes": 86582
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/三国演义/detail-1024.webp",
+              "format": "webp",
+              "bytes": 107546
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/三国演义/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 141580
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/三国演义/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 162383
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-两张车票",
+      "slug": "两张车票",
+      "source": "两张车票.png",
+      "sourceHash": "0dc311b05fe977d7da06716a0148cc9eef9afece55e32a961179f79836887faa",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《两张车票》文学封面设计作品",
+      "caption": "两张车票",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAQP/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQME/9oADAMBAAIQAxAAAAHBTPsGTRv2oCax0TD6ycErBzHb/8QAHRAAAwADAAMBAAAAAAAAAAAAAAECAxESEyIxEP/aAAgBAQABBQKY2vGc+rjUqmjtnT06elioWFClIyr3/KyTJV9nnlKszo6ZP2vppik//8QAGhEAAgMBAQAAAAAAAAAAAAAAAAECEiERMf/aAAgBAwEBPwHTSzI+jk0xWb6f/8QAGBEAAgMAAAAAAAAAAAAAAAAAAAECESD/2gAIAQIBAT8BwoodH//EABwQAAICAgMAAAAAAAAAAAAAAAARARAgITBRYf/aAAgBAQAGPwJ0xsikI6Nmoy94P//EAB0QAAICAwEBAQAAAAAAAAAAAAABESExQVEQYXH/2gAIAQEAAT8hbcgTNTMHebBKRhCQoo2A1JAxmP0IZNmDERS77tJfEPhUIdq2+D5y4NmxqiQ/idobNs//2gAMAwEAAgADAAAAEB6j2p3P/8QAGBEBAQADAAAAAAAAAAAAAAAAAQARITH/2gAIAQMBAT8Qb1KWUcBEm1//xAAXEQADAQAAAAAAAAAAAAAAAAAAAREQ/9oACAECAQE/ENhNRlUP/8QAIRAAAgICAgMAAwAAAAAAAAAAAREAITFRQWEQgZFxofD/2gAIAQEAAT8QoyB2I46nRHDUbHWkYAaiQIAG4nEuHg27iOCXkNsxZigJGK9fuJwAxQ/tS9AHa/kuutFCfYBXKZgX5rSWpcuK1gNn3BsoNiLffEeADpGpoA6hw45q5+ZX4wJruoEBAFqf/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/两张车票/thumb-480.avif",
+              "format": "avif",
+              "bytes": 12862
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/两张车票/thumb-768.avif",
+              "format": "avif",
+              "bytes": 33406
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/两张车票/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 69188
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/两张车票/thumb-480.webp",
+              "format": "webp",
+              "bytes": 15646
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/两张车票/thumb-768.webp",
+              "format": "webp",
+              "bytes": 41602
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/两张车票/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 77460
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/两张车票/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 31193
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/两张车票/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 78541
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/两张车票/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 143162
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/两张车票/detail-960.avif",
+              "format": "avif",
+              "bytes": 57226
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/两张车票/detail-1024.avif",
+              "format": "avif",
+              "bytes": 69188
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/两张车票/detail-960.webp",
+              "format": "webp",
+              "bytes": 68058
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/两张车票/detail-1024.webp",
+              "format": "webp",
+              "bytes": 77460
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/两张车票/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 125608
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/两张车票/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 143162
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-了不起的盖茨比",
+      "slug": "了不起的盖茨比",
+      "source": "了不起的盖茨比.png",
+      "sourceHash": "7e76c601047f23a49f4e67212af58406dbfb2e366f8af1e2a4cfc97bb9717df6",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《了不起的盖茨比》文学封面设计作品",
+      "caption": "了不起的盖茨比",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAQADAgX/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAAfLRZuUCYJgtsgaT/8QAGRAAAgMBAAAAAAAAAAAAAAAAARIAEBEw/9oACAEBAAEFAs2KYptox7OQL//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABoQAAICAwAAAAAAAAAAAAAAAAAxASARITD/2gAIAQEABj8CEKj7axFP/8QAHhABAAICAQUAAAAAAAAAAAAAAQARITEQIDBBYZH/2gAIAQEAAT8hFoS/y4SI07g1LVRf2exFVt7hpmI1N1l6P//aAAwDAQACAAMAAAAQUYwww1//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/EF//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/EF//xAAeEAEAAgICAwEAAAAAAAAAAAABABEhMUGBECBRkf/aAAgBAQABPxDZTmsfYaSYX8mK7VQ9OojBBslJKd2N1TGuhrWeIqU0VW5YhV5fWpTKgFP2dzvwsWeIEHpIPYsxecwDhruIm2f/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/了不起的盖茨比/thumb-480.avif",
+              "format": "avif",
+              "bytes": 11409
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/了不起的盖茨比/thumb-768.avif",
+              "format": "avif",
+              "bytes": 23899
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/了不起的盖茨比/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 42585
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/了不起的盖茨比/thumb-480.webp",
+              "format": "webp",
+              "bytes": 13778
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/了不起的盖茨比/thumb-768.webp",
+              "format": "webp",
+              "bytes": 30368
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/了不起的盖茨比/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 54578
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/了不起的盖茨比/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 25607
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/了不起的盖茨比/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 62269
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/了不起的盖茨比/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 112804
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/了不起的盖茨比/detail-960.avif",
+              "format": "avif",
+              "bytes": 38500
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/了不起的盖茨比/detail-1024.avif",
+              "format": "avif",
+              "bytes": 42585
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/了不起的盖茨比/detail-960.webp",
+              "format": "webp",
+              "bytes": 46454
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/了不起的盖茨比/detail-1024.webp",
+              "format": "webp",
+              "bytes": 54578
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/了不起的盖茨比/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 97199
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/了不起的盖茨比/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 112804
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-井边来客",
+      "slug": "井边来客",
+      "source": "井边来客.png",
+      "sourceHash": "d74b9b882e30dc3bd3e7695fa84e17664a2a8ad8c656ce9329ce55121a6c7005",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《井边来客》文学封面设计作品",
+      "caption": "井边来客",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAwACBAUB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQIA/9oADAMBAAIQAxAAAAHnTVWLOWgr7Gk5yshWHWN3IMz7f//EACEQAAICAQIHAAAAAAAAAAAAAAECAAMREhMEEBQhIzJD/9oACAEBAAEFAuSIzll0ytOzVRLWQeyVVgi8zBnxrszGXM2mjL4lYqRxE6gYa5mgZdIdA2pduf/EABcRAAMBAAAAAAAAAAAAAAAAAAABERD/2gAIAQMBAT8BuJMmU//EABkRAQEBAAMAAAAAAAAAAAAAAAEAAhAREv/aAAgBAgEBPwHh11epBjJf/8QAIhAAAwABAwMFAAAAAAAAAAAAAAERAhAhQRIxMiIzUWFx/9oACAEBAAY/AtJiS78lySn6VeJENyNHVkLFdjsx/bFgkenLpPcHdyo3R4nwJQs4Jzp//8QAIBABAAICAQQDAAAAAAAAAAAAAQARITFBEFFxkWGx8f/aAAgBAQABPyHpQi5dKHgOJtotXRiguO13MBK3KCQnNckrRZwS/wA1ifkQx4GNQe1xwCAxqcntbKiazNpLG0xa+ljgC9zE4HxB7kq2CNJSqjcJt26f/9oADAMBAAIAAwAAABCEW+s6L//EABcRAQEBAQAAAAAAAAAAAAAAAAEAERD/2gAIAQMBAT8QxvFOsQUlN//EABgRAQEBAQEAAAAAAAAAAAAAAAEAESEx/9oACAECAQE/ENlR7EsZLhe4Q+5f/8QAHhABAAICAwEBAQAAAAAAAAAAAQARITFBUXFhweH/2gAIAQEAAT8QuXHdkFqtAew1C7NBdXzCVu0pPIH2FFlUAb1pkt+1uIkUcgJ+3LzLn61yxUBwwG+sR/rYVmkV4FymmJayY5YeKLFqx9IHqDpBbB8VK1+QAQey4SprW6JvlxVioY1ThMlPYpboqC3KsyXIoJmX9idYGL5Ybn//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/井边来客/thumb-480.avif",
+              "format": "avif",
+              "bytes": 18158
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/井边来客/thumb-768.avif",
+              "format": "avif",
+              "bytes": 53501
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/井边来客/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 101392
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/井边来客/thumb-480.webp",
+              "format": "webp",
+              "bytes": 23152
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/井边来客/thumb-768.webp",
+              "format": "webp",
+              "bytes": 62440
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/井边来客/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 118868
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/井边来客/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 40774
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/井边来客/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 101913
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/井边来客/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 180313
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/井边来客/detail-960.avif",
+              "format": "avif",
+              "bytes": 89148
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/井边来客/detail-1024.avif",
+              "format": "avif",
+              "bytes": 101392
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/井边来客/detail-960.webp",
+              "format": "webp",
+              "bytes": 99596
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/井边来客/detail-1024.webp",
+              "format": "webp",
+              "bytes": 118868
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/井边来客/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 159585
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/井边来客/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 180313
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-倾城之恋",
+      "slug": "倾城之恋",
+      "source": "倾城之恋.png",
+      "sourceHash": "4018a47437560f40c119db01cfb021c2c22878d0c2c8a6c8a0b84e4612fc411a",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《倾城之恋》文学封面设计作品",
+      "caption": "倾城之恋",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/9oADAMBAAIQAxAAAAGHHXHc2RqlI6iMWmiL0YQlUP/EACAQAAICAQMFAAAAAAAAAAAAAAECABEQAxIxEyAhIkH/2gAIAQEAAQUCA8fQNxVdsBrCce0KKY2jOmYgoZXk3LOEBvs//8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAwEBPwFf/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAHBAAAQQDAQAAAAAAAAAAAAAAEAACITEBESBx/9oACAEBAAY/Ahpq1ixCgUo6d6KDuf/EAB4QAQACAgMAAwAAAAAAAAAAAAEAESExIFFhQZHB/9oACAEBAAE/IYEds9TCmIHzO0yKuvYt10dx0h03MNV9R23KWNuvGXv7GQe+CvwhBwXMEGswDJt4/wD/2gAMAwEAAgADAAAAEIjjyrzf/8QAFhEAAwAAAAAAAAAAAAAAAAAAESAh/9oACAEDAQE/EIG//8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERECH/2gAIAQIBAT8Q7RlZd//EACAQAQEAAwABBAMAAAAAAAAAAAERACExUSBhgZHR8PH/2gAIAQEAAT8QbZU3Z4wRNM4/GMTqdqbPnLYL9jhgKkdLtHGaBYYMgmEYP8wtGA8dZ1OdRlw/0Y853SV2kvxiEMIBbPQ5G8D6yJmncEphjr3xqER8YiIKHvkLYXz6P//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/倾城之恋/thumb-480.avif",
+              "format": "avif",
+              "bytes": 23807
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/倾城之恋/thumb-768.avif",
+              "format": "avif",
+              "bytes": 65984
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/倾城之恋/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 123506
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/倾城之恋/thumb-480.webp",
+              "format": "webp",
+              "bytes": 33066
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/倾城之恋/thumb-768.webp",
+              "format": "webp",
+              "bytes": 88680
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/倾城之恋/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 169114
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/倾城之恋/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 47631
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/倾城之恋/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 125138
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/倾城之恋/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 221965
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/倾城之恋/detail-960.avif",
+              "format": "avif",
+              "bytes": 108719
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/倾城之恋/detail-1024.avif",
+              "format": "avif",
+              "bytes": 123506
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/倾城之恋/detail-960.webp",
+              "format": "webp",
+              "bytes": 138316
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/倾城之恋/detail-1024.webp",
+              "format": "webp",
+              "bytes": 169114
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/倾城之恋/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 196046
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/倾城之恋/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 221965
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-傲慢与偏见",
+      "slug": "傲慢与偏见",
+      "source": "傲慢与偏见.png",
+      "sourceHash": "880fc2299b059a4e95bddfeec49cd102e22f867754bfc6dfc4dd4689b0c2e08e",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《傲慢与偏见》文学封面设计作品",
+      "caption": "傲慢与偏见",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEEAgP/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAAbgLptMRDWbeJThfrRw5Vo//xAAdEAACAwADAQEAAAAAAAAAAAACEQABAxASMQQg/9oACAEBAAEFAnUdR8KKL9bakJDfYStVltZn9BXWgF2HXzMLE0+FPJ//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAbEAADAAIDAAAAAAAAAAAAAAAAAREhMSAwYf/aAAgBAQAGPwLsiEykgvBM3DWGZ1w//8QAHRAAAwACAwEBAAAAAAAAAAAAAAERITFBUWEQIP/aAAgBAQABPyFocbMVoken8dOkSQSLS/S0tatZ7gqV4biuBiilDBESY9FdohsEsj3dDPhDjgfT8Qg6U4JSmuT/2gAMAwEAAgADAAAAEBgtIrPP/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEg/9oACAEDAQE/EMRH/8QAFhEBAQEAAAAAAAAAAAAAAAAAEBEA/9oACAECAQE/EC6v/8QAIRABAQACAgIBBQAAAAAAAAAAAREAITFRQWGRECCBodH/2gAIAQEAAT8QigMszwGS3E4Cy/j6FQF7S5ehnEmJUDU119xuV0V+MmrQuHzmihYcnFgGmCqe7khW4PHf+YT4R11mzKETHlzjIRY8KPM94+gfg6/eOk4OjLSduSGVslarb6bn/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/傲慢与偏见/thumb-480.avif",
+              "format": "avif",
+              "bytes": 17416
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/傲慢与偏见/thumb-768.avif",
+              "format": "avif",
+              "bytes": 48362
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/傲慢与偏见/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 95968
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/傲慢与偏见/thumb-480.webp",
+              "format": "webp",
+              "bytes": 25062
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/傲慢与偏见/thumb-768.webp",
+              "format": "webp",
+              "bytes": 75162
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/傲慢与偏见/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 154594
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/傲慢与偏见/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 39790
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/傲慢与偏见/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 107507
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/傲慢与偏见/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 195227
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/傲慢与偏见/detail-960.avif",
+              "format": "avif",
+              "bytes": 83349
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/傲慢与偏见/detail-1024.avif",
+              "format": "avif",
+              "bytes": 95968
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/傲慢与偏见/detail-960.webp",
+              "format": "webp",
+              "bytes": 122558
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/傲慢与偏见/detail-1024.webp",
+              "format": "webp",
+              "bytes": 154594
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/傲慢与偏见/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 171425
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/傲慢与偏见/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 195227
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-变形记",
+      "slug": "变形记",
+      "source": "变形记.png",
+      "sourceHash": "7f1146cfe62f826f940acfa041911471ed435198712eb1f6be90306c080bd8b1",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《变形记》文学封面设计作品",
+      "caption": "变形记",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAgMEAAEF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/9oADAMBAAIQAxAAAAEwNOKU2zt6E9AEEosWwWYB73V//8QAIBAAAgEEAQUAAAAAAAAAAAAAAQIAAxESIQQgIiMxMv/aAAgBAQABBQKM2IZ8ilSwlX444W2hUlYdvGXTL5YwyVlKmml4fe4QD1f/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAVEQEBAAAAAAAAAAAAAAAAAAAQYf/aAAgBAgEBPwFr/8QAHBAAAgICAwAAAAAAAAAAAAAAABECECAhATFh/9oACAEBAAY/AjZ4Lm5PvCQqQh3vL//EAB4QAAICAgIDAAAAAAAAAAAAAAERACEQMUFRIGGx/9oACAEBAAE/IYB0H+KbxPWCAN8wg4MdPiUegcMccGOO/UMCW3h4ywkVXQcZEagqLmlPy//aAAwDAQACAAMAAAAQARQkYw//xAAXEQEBAQEAAAAAAAAAAAAAAAARECEA/9oACAEDAQE/EOMY4X//xAAXEQEBAQEAAAAAAAAAAAAAAAABABEQ/9oACAECAQE/EC0VIgxdW8//xAAeEAEAAwEAAwADAAAAAAAAAAABABEhMUFRcSCB0f/aAAgBAQABPxBZvKloCXDa8bX7nhndeiMMQLg+wsJOFgr+y1qKtniPYx+yfks1C0S8cY0qI59j2OA7+Yhe5Y8El8MgmazmR5EGwO6lQijJoJAAAADhHv4f/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/变形记/thumb-480.avif",
+              "format": "avif",
+              "bytes": 13935
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/变形记/thumb-768.avif",
+              "format": "avif",
+              "bytes": 53148
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/变形记/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 99792
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/变形记/thumb-480.webp",
+              "format": "webp",
+              "bytes": 19152
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/变形记/thumb-768.webp",
+              "format": "webp",
+              "bytes": 64716
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/变形记/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 147370
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/变形记/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 32231
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/变形记/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 96169
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/变形记/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 183106
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/变形记/detail-960.avif",
+              "format": "avif",
+              "bytes": 83061
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/变形记/detail-1024.avif",
+              "format": "avif",
+              "bytes": 99792
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/变形记/detail-960.webp",
+              "format": "webp",
+              "bytes": 109162
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/变形记/detail-1024.webp",
+              "format": "webp",
+              "bytes": 147370
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/变形记/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 159887
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/变形记/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 183106
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-呐喊",
+      "slug": "呐喊",
+      "source": "呐喊.png",
+      "sourceHash": "ed130ddacdd99168e0c953f07b68bc639b5a419e8081a0b8d8616c21db5a1e0b",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《呐喊》文学封面设计作品",
+      "caption": "呐喊",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAQACAwT/xAAXAQADAQAAAAAAAAAAAAAAAAACAwQA/9oADAMBAAIQAxAAAAHgaqq0d9uS1YSr6ZwWuFtDmERp/8QAIBAAAgAEBwAAAAAAAAAAAAAAAQIAAxASESAhIjEyQf/aAAgBAQABBQLJjV+lSxIt2A1lC+DofIQ2tNYORxH/xAAXEQADAQAAAAAAAAAAAAAAAAAAARAC/9oACAEDAQE/AVFqo//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EAB4QAAEEAQUAAAAAAAAAAAAAAAEAEBEgAhIhIjFR/9oACAEBAAY/ArjjC3eCVqocfeqAqX//xAAeEAEAAQQDAQEAAAAAAAAAAAABEQAQITEgQZFhwf/aAAgBAQABPyHgdHd/0dTOPVCmH2w+QGqwEu4Tgin2JX2goOEo0ttXDNQ6I1ot/9oADAMBAAIAAwAAABCZem8rz//EABoRAQEAAgMAAAAAAAAAAAAAAAEAESEQMUH/2gAIAQMBAT8QQmSXFu3x5dC//8QAGBEBAAMBAAAAAAAAAAAAAAAAAQAQESH/2gAIAQIBAT8QaSu7Gf/EACAQAQABAwQDAQAAAAAAAAAAAAERABAhMUFRYSChwbH/2gAIAQEAAT8QM58GWGP1YYZ4o60whozj7ioaHoUhr8WPGyw7UoQorg1Fhyey7xBMWw+JNDmqhHZpqjrFt2BYUpa2IgiO++69K3//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/呐喊/thumb-480.avif",
+              "format": "avif",
+              "bytes": 14679
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/呐喊/thumb-768.avif",
+              "format": "avif",
+              "bytes": 55347
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/呐喊/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 114103
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/呐喊/thumb-480.webp",
+              "format": "webp",
+              "bytes": 19142
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/呐喊/thumb-768.webp",
+              "format": "webp",
+              "bytes": 69494
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/呐喊/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 148370
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/呐喊/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 33452
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/呐喊/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 98849
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/呐喊/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 187380
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/呐喊/detail-960.avif",
+              "format": "avif",
+              "bytes": 99474
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/呐喊/detail-1024.avif",
+              "format": "avif",
+              "bytes": 114103
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/呐喊/detail-960.webp",
+              "format": "webp",
+              "bytes": 117304
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/呐喊/detail-1024.webp",
+              "format": "webp",
+              "bytes": 148370
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/呐喊/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 163624
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/呐喊/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 187380
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-回声巷",
+      "slug": "回声巷",
+      "source": "回声巷.png",
+      "sourceHash": "94dbb520260eb0650a3f9c044801ca5cb29390e74c95b538e7254e283a3a1140",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《回声巷》文学封面设计作品",
+      "caption": "回声巷",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQIEAAP/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhADEAAAAWt58MbsCSja+AkKaZTpUPo//8QAHBAAAgMAAwEAAAAAAAAAAAAAAQIAERIDICIh/9oACAEBAAEFAk5qisGF/SQoZUYqjhnJUBG5Jn110JYuEXMiZ9dP/8QAFxEBAAMAAAAAAAAAAAAAAAAAAQAgIf/aAAgBAwEBPwHSLX//xAAXEQEAAwAAAAAAAAAAAAAAAAABACAh/9oACAECAQE/AcYFf//EABoQAAMBAQEBAAAAAAAAAAAAAAABESEgEjH/2gAIAQEABj8Cj0whpH9H5ZipWy9zi8//xAAfEAACAgIBBQAAAAAAAAAAAAAAAREhMUEgEGFxobH/2gAIAQEAAT8hdqvaJA8oh3CcPBWBFLRpPLJJLi2PK30aNN1xbSyYLybi+iFsXmghxf/aAAwDAQACAAMAAAAQW7Dbef8A/8QAGhEAAQUBAAAAAAAAAAAAAAAAAQAQESExQf/aAAgBAwEBPxAGjVwAtpDQF//EABkRAAIDAQAAAAAAAAAAAAAAAAABEBExQf/aAAgBAgEBPxB6YdHFRbP/xAAjEAEAAgEDAgcAAAAAAAAAAAABABEhEDFBcYEgUWGRsdHw/9oACAEBAAE/EKKw8fjjrPo0IgbZC+0cEHz0h80FiYWMQpEsPbmDj4llJ28o2ohS3PYcRjrRQcQ20ALoC8uhoqraiItuzEEYw7laGC9DcCAlBRfGblSC25r18P8A/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/回声巷/thumb-480.avif",
+              "format": "avif",
+              "bytes": 15477
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/回声巷/thumb-768.avif",
+              "format": "avif",
+              "bytes": 53633
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/回声巷/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 107072
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/回声巷/thumb-480.webp",
+              "format": "webp",
+              "bytes": 23222
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/回声巷/thumb-768.webp",
+              "format": "webp",
+              "bytes": 72662
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/回声巷/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 152270
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/回声巷/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 38565
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/回声巷/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 107564
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/回声巷/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 199292
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/回声巷/detail-960.avif",
+              "format": "avif",
+              "bytes": 91885
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/回声巷/detail-1024.avif",
+              "format": "avif",
+              "bytes": 107072
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/回声巷/detail-960.webp",
+              "format": "webp",
+              "bytes": 121054
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/回声巷/detail-1024.webp",
+              "format": "webp",
+              "bytes": 152270
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/回声巷/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 174018
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/回声巷/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 199292
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-围城",
+      "slug": "围城",
+      "source": "围城.png",
+      "sourceHash": "ae11a1e73d30fdcc538b61f12911c673e8071f7f174ca4f185805c281c0a285a",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《围城》文学封面设计作品",
+      "caption": "围城",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIEBQED/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAG2LmQDP841Gb09JVi3I1en/8QAHBAAAgMAAwEAAAAAAAAAAAAAAQIAERIDECAh/9oACAEBAAEFAiQJYvoi5Qv0/ISdNFYlmYhgvzIgoQi5tptptptp/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAwEBPwFf/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAGxAAAgIDAQAAAAAAAAAAAAAAAAERICEwMTL/2gAIAQEABj8CIpN8OEemdZ16f//EAB8QAAIBBAIDAAAAAAAAAAAAAAABERAhYaEgQTGB8f/aAAgBAQABPyFpDZJcvVLS0JUSvzkrOg+wIifqZFEtZZ3KCeBImSZ9GfRn0ZtH/9oADAMBAAIAAwAAABDACMtZP//EABYRAQEBAAAAAAAAAAAAAAAAABARAP/aAAgBAwEBPxAmj//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8QX//EACAQAQADAAEEAwEAAAAAAAAAAAEAESFBEDFRkSBhcYH/2gAIAQEAAT8QEUl7EGAEXZ+dRdiubiio7tvvfzrSGAav76aaZF00iKkBDWVhBbu8Q5t/kUsz5rYWAXmbOfSZdvpDxfSGefSf/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/围城/thumb-480.avif",
+              "format": "avif",
+              "bytes": 18538
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/围城/thumb-768.avif",
+              "format": "avif",
+              "bytes": 61604
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/围城/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 121016
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/围城/thumb-480.webp",
+              "format": "webp",
+              "bytes": 24750
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/围城/thumb-768.webp",
+              "format": "webp",
+              "bytes": 90910
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/围城/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 186812
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/围城/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 35013
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/围城/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 108734
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/围城/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 209095
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/围城/detail-960.avif",
+              "format": "avif",
+              "bytes": 103447
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/围城/detail-1024.avif",
+              "format": "avif",
+              "bytes": 121016
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/围城/detail-960.webp",
+              "format": "webp",
+              "bytes": 148600
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/围城/detail-1024.webp",
+              "format": "webp",
+              "bytes": 186812
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/围城/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 181998
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/围城/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 209095
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-堂吉诃德",
+      "slug": "堂吉诃德",
+      "source": "堂吉诃德.png",
+      "sourceHash": "193a116a24022df399ad078be3230ad47bc898d26e0971cca08edac95234ba9c",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《堂吉诃德》文学封面设计作品",
+      "caption": "堂吉诃德",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAgMABAUB/8QAFwEBAQEBAAAAAAAAAAAAAAAAAgADAf/aAAwDAQACEAMQAAABMyuZrnYsLM08+1oLIMmbQ+iyrUUd3//EAB4QAAIBBAMBAAAAAAAAAAAAAAECAwAQERMSITIx/9oACAEBAAEFAtpekgr5aLC3HoHVIpsvqVe4kYLaPGu69IGweYrIr//EABYRAQEBAAAAAAAAAAAAAAAAAAEQEf/aAAgBAwEBPwEITGf/xAAYEQEAAwEAAAAAAAAAAAAAAAABAhAxEf/aAAgBAgEBPwFeZUspSv/EACAQAAECBgMBAAAAAAAAAAAAAAEAEAIRISJBURIgMWH/2gAIAQEABj8CtFVc9K7co6XzDFCWVKJ4T04lE7b1f//EAB4QAQACAgIDAQAAAAAAAAAAAAEAESFREEEgMWGh/9oACAEBAAE/IdO31KW1cAFHFPMBhnXhfWr7HyUAXlFwdJmKubp1MRK/eVY6DwwclQ1L+NQfZBvQn//aAAwDAQACAAMAAAAQzHjjHM//xAAZEQACAwEAAAAAAAAAAAAAAAABEQAQIVH/2gAIAQMBAT8QZppwVQ5RET//xAAZEQEAAwEBAAAAAAAAAAAAAAABABARITH/2gAIAQIBAT8Q8lMIaWvZoz//xAAhEAEAAQQBBQEBAAAAAAAAAAABEQAhMVFBEGFxgZGhsf/aAAgBAQABPxDmOFlIO2+Wh9ObowIBwVN84orYawq4R1v71AIEKnuoU3MZZWP7RQRGWa1SBhQaQdAVkbuc1j6iBrD8SrXTuHDt26uLhvPyhk6q9i1sxNOo5ETI8Kyj5CsiPdf/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/堂吉诃德/thumb-480.avif",
+              "format": "avif",
+              "bytes": 21444
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/堂吉诃德/thumb-768.avif",
+              "format": "avif",
+              "bytes": 62681
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/堂吉诃德/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 120814
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/堂吉诃德/thumb-480.webp",
+              "format": "webp",
+              "bytes": 31022
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/堂吉诃德/thumb-768.webp",
+              "format": "webp",
+              "bytes": 85826
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/堂吉诃德/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 165628
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/堂吉诃德/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 45929
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/堂吉诃德/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 121369
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/堂吉诃德/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 220623
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/堂吉诃德/detail-960.avif",
+              "format": "avif",
+              "bytes": 105126
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/堂吉诃德/detail-1024.avif",
+              "format": "avif",
+              "bytes": 120814
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/堂吉诃德/detail-960.webp",
+              "format": "webp",
+              "bytes": 136690
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/堂吉诃德/detail-1024.webp",
+              "format": "webp",
+              "bytes": 165628
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/堂吉诃德/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 193195
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/堂吉诃德/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 220623
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-夜班船",
+      "slug": "夜班船",
+      "source": "夜班船.png",
+      "sourceHash": "63d55140aa346829213a18bad36b764bc949c024abedd1b6f235bad582b5a09d",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《夜班船》文学封面设计作品",
+      "caption": "夜班船",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwT/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhADEAAAAeTTGnOc1CNNMAU0BXDU/wD/xAAdEAAABgMBAAAAAAAAAAAAAAABAhESEyIAICEw/9oACAEBAAEFAmUisYENjqydMLh802//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAVEQEBAAAAAAAAAAAAAAAAAAAgIf/aAAgBAgEBPwGr/8QAHBAAAgEFAQAAAAAAAAAAAAAAABEBEBIgMEGR/9oACAEBAAY/AriIqkMezvmX/8QAHRABAAIDAAMBAAAAAAAAAAAAAQARECExMEFRYf/aAAgBAQABPyH6nsaXHYwmB1j9qXrQslrx49roY16Q945FXuP/2gAMAwEAAgADAAAAEAZ1PD1P/8QAGBEBAQADAAAAAAAAAAAAAAAAAQAgIUH/2gAIAQMBAT8Q1OCnC//EABkRAQACAwAAAAAAAAAAAAAAAAEAESAxQf/aAAgBAgEBPxCoNYA9Z//EAB4QAQADAAICAwAAAAAAAAAAAAEAETEhQRCxYXHh/9oACAEBAAE/EOVljj4uvcFPmiqdRwyKRdyEvyAFcq6KntgO+cemMocq4u/DvkjvkiNrUKAi3oi4P3+5iKd7KjsFVijELSsJ/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/夜班船/thumb-480.avif",
+              "format": "avif",
+              "bytes": 12326
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/夜班船/thumb-768.avif",
+              "format": "avif",
+              "bytes": 43451
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/夜班船/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 96613
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/夜班船/thumb-480.webp",
+              "format": "webp",
+              "bytes": 17812
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/夜班船/thumb-768.webp",
+              "format": "webp",
+              "bytes": 61928
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/夜班船/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 122504
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/夜班船/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 32035
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/夜班船/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 91261
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/夜班船/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 172894
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/夜班船/detail-960.avif",
+              "format": "avif",
+              "bytes": 84812
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/夜班船/detail-1024.avif",
+              "format": "avif",
+              "bytes": 96613
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/夜班船/detail-960.webp",
+              "format": "webp",
+              "bytes": 96278
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/夜班船/detail-1024.webp",
+              "format": "webp",
+              "bytes": 122504
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/夜班船/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 150484
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/夜班船/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 172894
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-小王子",
+      "slug": "小王子",
+      "source": "小王子.png",
+      "sourceHash": "ed42fbf7250af2522c2fc1934f2207f82e44c7129ee7abedc705b8a95d4cac6b",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《小王子》文学封面设计作品",
+      "caption": "小王子",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECBAX/xAAXAQEBAQEAAAAAAAAAAAAAAAABAwAC/9oADAMBAAIQAxAAAAHlgLQApXOyATfMuNc0bMlOP//EABsQAAEFAQEAAAAAAAAAAAAAAAEAAhARIBIx/9oACAEBAAEFAooqpvQRnpEByc2s+H//xAAWEQEBAQAAAAAAAAAAAAAAAAABACD/2gAIAQMBAT8Byl//xAAWEQEBAQAAAAAAAAAAAAAAAAABACD/2gAIAQIBAT8ByN//xAAUEAEAAAAAAAAAAAAAAAAAAABA/9oACAEBAAY/Akf/xAAeEAEAAQMFAQAAAAAAAAAAAAABABARUSAhMUFhsf/aAAgBAQABPyGG7N58igHNfuKPU50d5yrcTfmJ7M0WXxEuWeGJcMT/2gAMAwEAAgADAAAAEPannT9f/8QAFxEAAwEAAAAAAAAAAAAAAAAAABExIP/aAAgBAwEBPxDFoo//xAAXEQADAQAAAAAAAAAAAAAAAAAAETEg/9oACAECAQE/EMSDj//EAB0QAQADAQADAQEAAAAAAAAAAAEAESExEFFxQYH/2gAIAQEAAT8QWBANWICldvyIznHgac7Ol323sEARWFt5AVQWsSnfJfamh+Q1/Hgmi3P0CAUl10xI7d28g7EGqyNgMS2LDY6PVU//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/小王子/thumb-480.avif",
+              "format": "avif",
+              "bytes": 11838
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/小王子/thumb-768.avif",
+              "format": "avif",
+              "bytes": 33180
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/小王子/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 62582
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/小王子/thumb-480.webp",
+              "format": "webp",
+              "bytes": 14508
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/小王子/thumb-768.webp",
+              "format": "webp",
+              "bytes": 44296
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/小王子/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 87026
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/小王子/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 25252
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/小王子/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 71751
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/小王子/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 137527
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/小王子/detail-960.avif",
+              "format": "avif",
+              "bytes": 53777
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/小王子/detail-1024.avif",
+              "format": "avif",
+              "bytes": 62582
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/小王子/detail-960.webp",
+              "format": "webp",
+              "bytes": 70018
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/小王子/detail-1024.webp",
+              "format": "webp",
+              "bytes": 87026
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/小王子/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 118027
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/小王子/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 137527
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-局外人",
+      "slug": "局外人",
+      "source": "局外人.png",
+      "sourceHash": "d1d87527860e6227b4b95c2f90e27de2c54fc2214c3a0171f852a895c8511b6f",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《局外人》文学封面设计作品",
+      "caption": "局外人",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIEBQMB/8QAFwEBAQEBAAAAAAAAAAAAAAAAAwIBBP/aAAwDAQACEAMQAAABhZLS6bnAYwaF8atoz6ijNfmInU4Gb//EAB4QAAIBBAMBAAAAAAAAAAAAAAACAQMQEhMEESEy/9oACAEBAAEFAhVyZVhItxvq9B8Xtqc1sU6jKbIOpk9U2sbWO/Mpv//EABcRAAMBAAAAAAAAAAAAAAAAAAAQEQH/2gAIAQMBAT8BVxQh/8QAFhEBAQEAAAAAAAAAAAAAAAAAARAS/9oACAECAQE/AW5b/8QAHRAAAgEEAwAAAAAAAAAAAAAAAAERECAxQSEygf/aAAgBAQAGPwIhEKrs5w64MENSbJlv06I1d//EAB8QAAICAQQDAAAAAAAAAAAAAAERACExECBxkUFRYf/aAAgBAQABPyGGF5osuo2+hsBxjYSPMCq35mEIa4KAJgIsVoDsOKwOk4+oDCM3LGzr/9oADAMBAAIAAwAAABBRwA933//EABgRAQEBAQEAAAAAAAAAAAAAAAEAEVEQ/9oACAEDAQE/EFw8YU7Z5Yv/xAAXEQEBAQEAAAAAAAAAAAAAAAABEQAh/9oACAECAQE/EFC57mJMgzXQ3//EACIQAQABAwMEAwAAAAAAAAAAAAERADFRECFBIGFxgZHR4f/aAAgBAQABPxCaveK+Dlo5AOXlcupqbiHt/OgFKAm4w6Nd581cE80ShOwqR91dJ9lJAW4rtjzULQSDIjMrQCAmDRTIiXA7NOzTWlvGv//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/局外人/thumb-480.avif",
+              "format": "avif",
+              "bytes": 13092
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/局外人/thumb-768.avif",
+              "format": "avif",
+              "bytes": 48789
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/局外人/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 107233
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/局外人/thumb-480.webp",
+              "format": "webp",
+              "bytes": 17034
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/局外人/thumb-768.webp",
+              "format": "webp",
+              "bytes": 63368
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/局外人/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 140762
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/局外人/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 30687
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/局外人/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 89651
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/局外人/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 173265
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/局外人/detail-960.avif",
+              "format": "avif",
+              "bytes": 91495
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/局外人/detail-1024.avif",
+              "format": "avif",
+              "bytes": 107233
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/局外人/detail-960.webp",
+              "format": "webp",
+              "bytes": 100056
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/局外人/detail-1024.webp",
+              "format": "webp",
+              "bytes": 140762
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/局外人/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 150129
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/局外人/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 173265
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-岩间兰",
+      "slug": "岩间兰",
+      "source": "岩间兰.png",
+      "sourceHash": "46b3d8548b2ebbaf55aa783f6330a0e25991a004ef6bdf9cdca149bc507cd01c",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《岩间兰》文学封面设计作品",
+      "caption": "岩间兰",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECBAX/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAgED/9oADAMBAAIQAxAAAAHoxdzoBESJDm78N6zcqmv/xAAdEAACAgEFAAAAAAAAAAAAAAABAgARIRASEyAw/9oACAEBAAEFArzePK+iuVincNOMxVZTcuf/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAWEQADAAAAAAAAAAAAAAAAAAAQICH/2gAIAQIBAT8BSD//xAAYEAACAwAAAAAAAAAAAAAAAAAAESAxQP/aAAgBAQAGPwIrA5//xAAdEAEAAgEFAQAAAAAAAAAAAAABABEQITAxUXFB/9oACAEBAAE/IeQriCbaHrYv4ZdEM1hydQRGfODETy5WVn//2gAMAwEAAgADAAAAEFw341AP/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAERIP/aAAgBAwEBPxDCqIf/xAAXEQEBAQEAAAAAAAAAAAAAAAABABEg/9oACAECAQE/EOFVt//EAB0QAQACAgMBAQAAAAAAAAAAAAEAESExEEFRcdH/2gAIAQEAAT8Qv0Iu/cRSqDVmGSJDi7lBCNns98gUVcdSoazpGaY1wwUAJu2iXpl7Ox4YGfuEUA50JPpGjuf/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/岩间兰/thumb-480.avif",
+              "format": "avif",
+              "bytes": 13517
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/岩间兰/thumb-768.avif",
+              "format": "avif",
+              "bytes": 39840
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/岩间兰/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 87170
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/岩间兰/thumb-480.webp",
+              "format": "webp",
+              "bytes": 17250
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/岩间兰/thumb-768.webp",
+              "format": "webp",
+              "bytes": 61294
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/岩间兰/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 135582
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/岩间兰/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 29596
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/岩间兰/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 89712
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/岩间兰/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 174409
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/岩间兰/detail-960.avif",
+              "format": "avif",
+              "bytes": 71026
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/岩间兰/detail-1024.avif",
+              "format": "avif",
+              "bytes": 87170
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/岩间兰/detail-960.webp",
+              "format": "webp",
+              "bytes": 106694
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/岩间兰/detail-1024.webp",
+              "format": "webp",
+              "bytes": 135582
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/岩间兰/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 151462
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/岩间兰/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 174409
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-平凡的世界",
+      "slug": "平凡的世界",
+      "source": "平凡的世界.png",
+      "sourceHash": "f9deeaa5fe8db58620acda7305988ea678e73424ea25da4dd5902ed8a7993424",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《平凡的世界》文学封面设计作品",
+      "caption": "平凡的世界",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAQIAAwUE/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAEDAv/aAAwDAQACEAMQAAAB0VcQohaBz2cRzTQOezVZEWwJGf/EABsQAAMBAQEBAQAAAAAAAAAAAAABERACEhMh/9oACAEBAAEFAinpCa2Z7Yu0W5+FF0z6dC2lSKV5/8QAFxEBAAMAAAAAAAAAAAAAAAAAEAAREv/aAAgBAwEBPwEqZf/EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABcQAQEBAQAAAAAAAAAAAAAAACAxITD/2gAIAQEABj8C46IYv//EAB4QAAMAAgIDAQAAAAAAAAAAAAABESFBUXEQMWGR/9oACAEBAAE/IYNE89kN6ow4vfmOETIt0PgCT0fhPhRlpREvokhFcuE4oqOYOwdf0tudCP/aAAwDAQACAAMAAAAQV12Iag//xAAYEQADAQEAAAAAAAAAAAAAAAAAARARUf/aAAgBAwEBPxCZY+DZ/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERECH/2gAIAQIBAT8QOFYmTP/EACAQAQACAgICAwEAAAAAAAAAAAEAESExQWFxoRCBsZH/2gAIAQEAAT8QhsKkHTiKkVizHEVs0B18JeycPqgSxjGqlbO/iKMhdQqyTqEWALk45mav1NpvreYDUvy1AAMqxxKFbmeG+1+iUh1IFYgopWaooi0cH+pQQ8Ar8hs7Pc//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/平凡的世界/thumb-480.avif",
+              "format": "avif",
+              "bytes": 21193
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/平凡的世界/thumb-768.avif",
+              "format": "avif",
+              "bytes": 60955
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/平凡的世界/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 116882
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/平凡的世界/thumb-480.webp",
+              "format": "webp",
+              "bytes": 27646
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/平凡的世界/thumb-768.webp",
+              "format": "webp",
+              "bytes": 81156
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/平凡的世界/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 160434
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/平凡的世界/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 40853
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/平凡的世界/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 112400
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/平凡的世界/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 205371
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/平凡的世界/detail-960.avif",
+              "format": "avif",
+              "bytes": 103022
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/平凡的世界/detail-1024.avif",
+              "format": "avif",
+              "bytes": 116882
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/平凡的世界/detail-960.webp",
+              "format": "webp",
+              "bytes": 128978
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/平凡的世界/detail-1024.webp",
+              "format": "webp",
+              "bytes": 160434
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/平凡的世界/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 180536
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/平凡的世界/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 205371
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-摘星人",
+      "slug": "摘星人",
+      "source": "摘星人.png",
+      "sourceHash": "b69e4222e77b2dd42741abb40314b617f694d865c1bc103d14bc98406f3afaba",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《摘星人》文学封面设计作品",
+      "caption": "摘星人",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEDAgT/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQP/2gAMAwEAAhADEAAAAeUFpmxFaWsQAVSdJy2nkP/EAB0QAAAFBQAAAAAAAAAAAAAAAAABECAxAhESIUL/2gAIAQEAAQUCbClKkzkYbsKmf//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABcQAQADAAAAAAAAAAAAAAAAACABMDH/2gAIAQEABj8Cslav/8QAHRAAAgEEAwAAAAAAAAAAAAAAAREAECAhMUFhcf/aAAgBAQABPyG1aGosYck1xBWa90VBzmj7mCFn/9oADAMBAAIAAwAAABBc2/1Tz//EABYRAAMAAAAAAAAAAAAAAAAAAAEQIP/aAAgBAwEBPxCCv//EABgRAAMBAQAAAAAAAAAAAAAAAAABEBFB/9oACAECAQE/EJ2Ixn//xAAiEAEAAQQBAwUAAAAAAAAAAAABEQAQIUFRIDFhcYGxwfD/2gAIAQEAAT8Q3QTLIQTl733S0pLObwDzNOVy39AkXKT3H74shCIFniKYMOSEeOaxHqdcY+no/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/摘星人/thumb-480.avif",
+              "format": "avif",
+              "bytes": 9468
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/摘星人/thumb-768.avif",
+              "format": "avif",
+              "bytes": 26535
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/摘星人/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 70516
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/摘星人/thumb-480.webp",
+              "format": "webp",
+              "bytes": 13666
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/摘星人/thumb-768.webp",
+              "format": "webp",
+              "bytes": 44736
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/摘星人/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 101640
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/摘星人/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 27703
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/摘星人/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 80387
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/摘星人/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 153835
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/摘星人/detail-960.avif",
+              "format": "avif",
+              "bytes": 56709
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/摘星人/detail-1024.avif",
+              "format": "avif",
+              "bytes": 70516
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/摘星人/detail-960.webp",
+              "format": "webp",
+              "bytes": 78894
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/摘星人/detail-1024.webp",
+              "format": "webp",
+              "bytes": 101640
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/摘星人/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 133535
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/摘星人/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 153835
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-春水裁衣",
+      "slug": "春水裁衣",
+      "source": "春水裁衣.png",
+      "sourceHash": "13c4d810b3fc0b0ff72e933117b14a6ae999de8e03257f40054c547c1ff3704e",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《春水裁衣》文学封面设计作品",
+      "caption": "春水裁衣",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAEEAgMF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/9oADAMBAAIQAxAAAAG5LODo8boFBVx5NqVTwqAXRP/EABwQAAICAwEBAAAAAAAAAAAAAAECEBEAAxIhQf/aAAgBAQABBQL7Ynn3gVXs2BgIMbHbrNTIBmx0qCblULZ//8QAFhEBAQEAAAAAAAAAAAAAAAAAEBEA/9oACAEDAQE/AW6n/8QAFhEBAQEAAAAAAAAAAAAAAAAAEBEA/9oACAECAQE/AWaH/8QAGxAAAQQDAAAAAAAAAAAAAAAAEBEgITEAAVH/2gAIAQEABj8CYoV6ULkdM7MZ/8QAHBABAAIDAQEBAAAAAAAAAAAAAQARECExQSBR/9oACAEBAAE/IbNL3KC1JZde4Q975OTdQJ0t+HoQnFwpbA8xS9PVx12IY0vKyi2OeM1+s//aAAwDAQACAAMAAAAQ09IkrO//xAAYEQEAAwEAAAAAAAAAAAAAAAABABARIf/aAAgBAwEBPxDtLkNRp//EABgRAQADAQAAAAAAAAAAAAAAAAEAEBEh/9oACAECAQE/EOUGxxCn/8QAHxABAQACAgIDAQAAAAAAAAAAAREAIRAxQWEgUYFx/9oACAEBAAE/ENSVFnmYyCLLfOUVEbTilOjQcVGoKm/OOQrs9/C4zPtwyu8JtWSNLi76/XeCWm37fWIFQH26xo4tNo/3xj0XvimZ9tyzonDZX8Bn/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/春水裁衣/thumb-480.avif",
+              "format": "avif",
+              "bytes": 12302
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/春水裁衣/thumb-768.avif",
+              "format": "avif",
+              "bytes": 31703
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/春水裁衣/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 61853
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/春水裁衣/thumb-480.webp",
+              "format": "webp",
+              "bytes": 15088
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/春水裁衣/thumb-768.webp",
+              "format": "webp",
+              "bytes": 40054
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/春水裁衣/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 79448
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/春水裁衣/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 27438
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/春水裁衣/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 75274
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/春水裁衣/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 139230
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/春水裁衣/detail-960.avif",
+              "format": "avif",
+              "bytes": 52968
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/春水裁衣/detail-1024.avif",
+              "format": "avif",
+              "bytes": 61853
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/春水裁衣/detail-960.webp",
+              "format": "webp",
+              "bytes": 66404
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/春水裁衣/detail-1024.webp",
+              "format": "webp",
+              "bytes": 79448
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/春水裁衣/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 121798
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/春水裁衣/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 139230
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-晒盐记",
+      "slug": "晒盐记",
+      "source": "晒盐记.png",
+      "sourceHash": "ce95ec08acf4b96a31871b39df1529ed92ada8654cf5d3533792697bd48db909",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《晒盐记》文学封面设计作品",
+      "caption": "晒盐记",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAQADBAL/xAAXAQEBAQEAAAAAAAAAAAAAAAABAAID/9oADAMBAAIQAxAAAAHSWHDrYiQR1kkk956tTU6elP/EAB4QAAICAgIDAAAAAAAAAAAAAAABAhEDEiEiECAy/9oACAEBAAEFAnk7rJwvGqvSPpZaLRqjRDqL+i0PIRimdR3Jx0ibI4P/xAAXEQEAAwAAAAAAAAAAAAAAAAAQAREh/9oACAEDAQE/ASzIP//EABYRAQEBAAAAAAAAAAAAAAAAABARAP/aAAgBAgEBPwEmj//EACAQAAECBQUAAAAAAAAAAAAAAAABMQIQESFBEiIwgeH/2gAIAQEABj8C00G48SYsnZ4bUKxKYLqOg6S//8QAIBAAAgEDBQEBAAAAAAAAAAAAAAERIUFREDFhcZGh0f/aAAgBAQABPyGH6CSThWBpS0b5RUSlCXO4qKNJIZRyIiuiW3oWNejqJpU3U4yGvdehTontoaQ+jv6GtoVF4l/Qqwf/2gAMAwEAAgADAAAAEGQywu4P/8QAGREAAwADAAAAAAAAAAAAAAAAAAERECEx/9oACAEDAQE/EMUVjXTbG6f/xAAYEQADAQEAAAAAAAAAAAAAAAAAEBEhAf/aAAgBAgEBPxDFJBvV/8QAIxABAAICAQMEAwAAAAAAAAAAAQARITFRQWFxgZHR4RCx8f/aAAgBAQABPxCz6DWXa4gkT1LNX0iKSlBTiEZPNtGrljoX1MPMIA0FGfwg2nvP6xBGhngYqpJ7tQ4x3+8sXb4wgTeWb0QCio3o9OYddQcnxH7Z4EqULoNQrgDx94Iak4FoPiEqTnf6hoN6IPJ9mf/Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/晒盐记/thumb-480.avif",
+              "format": "avif",
+              "bytes": 21819
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/晒盐记/thumb-768.avif",
+              "format": "avif",
+              "bytes": 66243
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晒盐记/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 123134
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/晒盐记/thumb-480.webp",
+              "format": "webp",
+              "bytes": 30540
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/晒盐记/thumb-768.webp",
+              "format": "webp",
+              "bytes": 86208
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晒盐记/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 166370
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/晒盐记/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 46567
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/晒盐记/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 121086
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晒盐记/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 215895
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/晒盐记/detail-960.avif",
+              "format": "avif",
+              "bytes": 107443
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晒盐记/detail-1024.avif",
+              "format": "avif",
+              "bytes": 123134
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/晒盐记/detail-960.webp",
+              "format": "webp",
+              "bytes": 136100
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晒盐记/detail-1024.webp",
+              "format": "webp",
+              "bytes": 166370
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/晒盐记/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 190543
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晒盐记/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 215895
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-晾布的人",
+      "slug": "晾布的人",
+      "source": "晾布的人.png",
+      "sourceHash": "2333d4879e3475fe3b0baac848581a20af148387d5e20672eb9d47389551fbdb",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《晾布的人》文学封面设计作品",
+      "caption": "晾布的人",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQMEAgD/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAgQB/9oADAMBAAIQAxAAAAHZzRg2JzRIChJrrZWgIPLUddU//8QAHhAAAQQBBQAAAAAAAAAAAAAAAAECERIQICIyM0P/2gAIAQEAAQUCiSpUUZzw7tau+xY9NVhFnMEH/8QAGBEBAAMBAAAAAAAAAAAAAAAAABAREiH/2gAIAQMBAT8BtbLMdf/EABkRAAIDAQAAAAAAAAAAAAAAAAABAhEhEP/aAAgBAgEBPwFumRdj0Wcw/8QAGhABAAEFAAAAAAAAAAAAAAAAARAAIDBhcf/aAAgBAQAGPwKxl1TyXL//xAAdEAACAgIDAQAAAAAAAAAAAAAAAREhEGEgMVGh/9oACAEBAAE/IVRY3E5RtT0V2LNtBDERaj8kuX3hGZfRrZiQP//aAAwDAQACAAMAAAAQFPZXS0//xAAZEQEBAQADAAAAAAAAAAAAAAABABEQIVH/2gAIAQMBAT8Q2W1IEjpOA9X/xAAZEQEBAQADAAAAAAAAAAAAAAABABEQITH/2gAIAQIBAT8QbAkTsReWddcLP//EACEQAQACAgICAgMAAAAAAAAAAAEAESExEFFBcZGhscHR/9oACAEBAAE/ELgMm3XUDqn1EuaIQnJHxiEybRfWeat6B7jsGKGoHmOkfmXM6/Vf2UDiHFF1HfA1KUNIQ0W/qO+ANGLuoE4KyVXif//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/晾布的人/thumb-480.avif",
+              "format": "avif",
+              "bytes": 20349
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/晾布的人/thumb-768.avif",
+              "format": "avif",
+              "bytes": 67040
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晾布的人/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 133589
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/晾布的人/thumb-480.webp",
+              "format": "webp",
+              "bytes": 27834
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/晾布的人/thumb-768.webp",
+              "format": "webp",
+              "bytes": 91714
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晾布的人/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 191052
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/晾布的人/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 44554
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/晾布的人/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 123747
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晾布的人/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 229787
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/晾布的人/detail-960.avif",
+              "format": "avif",
+              "bytes": 115929
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晾布的人/detail-1024.avif",
+              "format": "avif",
+              "bytes": 133589
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/晾布的人/detail-960.webp",
+              "format": "webp",
+              "bytes": 151614
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晾布的人/detail-1024.webp",
+              "format": "webp",
+              "bytes": 191052
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/晾布的人/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 202859
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/晾布的人/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 229787
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-枇杷巷",
+      "slug": "枇杷巷",
+      "source": "枇杷巷.png",
+      "sourceHash": "51b8856106eb51ece82ccc81c4092c4515093cd7a39f074fa9fbd17d71cd68e2",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《枇杷巷》文学封面设计作品",
+      "caption": "枇杷巷",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAgMEAAH/xAAYAQADAQEAAAAAAAAAAAAAAAAAAQMCBP/aAAwDAQACEAMQAAAB60k89dqDBAJa81dYpUgxm5tqhpWv/8QAHhAAAgICAgMAAAAAAAAAAAAAAQIAEQMSECETIkH/2gAIAQEAAQUCUWSAZ43gDKTaxx1iNqpMSyqvETWDafVG/C3seFXuKLZ8esVyp9r/AP/EABgRAAIDAAAAAAAAAAAAAAAAABARAAEh/9oACAEDAQE/AVkQo//EABURAQEAAAAAAAAAAAAAAAAAABEg/9oACAECAQE/AWv/xAAfEAACAgEEAwAAAAAAAAAAAAAAAREhEAIiMWFBUXH/2gAIAQEABj8CsiY6ODhkC1HwsfsjVaGXi+cPO13hI6IZ4P/EACAQAQACAwABBQEAAAAAAAAAAAEAIRExQVEQYXGBsZH/2gAIAQEAAT8hsssfsZAUa4lmP1A7gjGm9sw8DHQbhLSpQmlEXzlOeTtZzqXbR2zTCSLHL5gnHMAR7Erl3PeGZoDY+ny5EVWp9Rb5L8DP9n//2gAMAwEAAgADAAAAEDEuZIj/AP/EABgRAQEBAQEAAAAAAAAAAAAAAAEAETFB/9oACAEDAQE/EHOoKaW3Fj2E8v/EABgRAAMBAQAAAAAAAAAAAAAAAAABERAh/9oACAECAQE/EOnCkykZ/8QAIhABAAICAgICAwEAAAAAAAAAAQARITFBUWFxgaEQkcHR/9oACAEBAAE/ELVORTfp/sJA4IfR59zmHulR60EtCxJSBAWRt8eI+Ubb8TOMdC8nEC3CvRfP8gdfQtInWYleBAzGDMj9KlRbhvBQGd9y4ARa+YlSi0+jEGCnTcGm+VuvUZta29y6QTcgmkn4agu8vXMthXUPI+Y8K/hVxnqGzT0paT//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/枇杷巷/thumb-480.avif",
+              "format": "avif",
+              "bytes": 28449
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/枇杷巷/thumb-768.avif",
+              "format": "avif",
+              "bytes": 74855
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/枇杷巷/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 133944
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/枇杷巷/thumb-480.webp",
+              "format": "webp",
+              "bytes": 43100
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/枇杷巷/thumb-768.webp",
+              "format": "webp",
+              "bytes": 105158
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/枇杷巷/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 191870
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/枇杷巷/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 62393
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/枇杷巷/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 147300
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/枇杷巷/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 253039
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/枇杷巷/detail-960.avif",
+              "format": "avif",
+              "bytes": 117229
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/枇杷巷/detail-1024.avif",
+              "format": "avif",
+              "bytes": 133944
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/枇杷巷/detail-960.webp",
+              "format": "webp",
+              "bytes": 159024
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/枇杷巷/detail-1024.webp",
+              "format": "webp",
+              "bytes": 191870
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/枇杷巷/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 224448
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/枇杷巷/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 253039
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-水浒传",
+      "slug": "水浒传",
+      "source": "水浒传.png",
+      "sourceHash": "b3fe8aac02f6935b0d9e996380932b7ad8458f3e3cb10b54af27a241e55cb563",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《水浒传》文学封面设计作品",
+      "caption": "水浒传",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAwACBAEF/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAEDAv/aAAwDAQACEAMQAAAB9EhxY7aXHQNy0nNDY67EkVpVK//EABwQAQACAgMBAAAAAAAAAAAAAAEAAgMRECExEv/aAAgBAQABBQKWs0jnZhVMl1ndmuBhUo66ArFi7OHUTp3sLS3npxX63P/EABcRAQADAAAAAAAAAAAAAAAAAAEAESD/2gAIAQMBAT8BCNZ//8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAHRAAAgMAAgMAAAAAAAAAAAAAAAEQESECIiAxgf/aAAgBAQAGPwIt1RiNdlcVy+R2ZaVFGLx2MYuxp6m3H//EAB4QAQACAgIDAQAAAAAAAAAAAAEAESExUWEQcYHB/9oACAEBAAE/IV7zxBvjXmP1HuONjPqWKAbgKF29sQlByG4I4CiOg0dQSixOSEnfkUijAIXqFagm1q33KXRdRc+D5GxPu5Vv7P/aAAwDAQACAAMAAAAQNmPlvt//xAAYEQADAQEAAAAAAAAAAAAAAAABEEEAEf/aAAgBAwEBPxAFOKHxf//EABkRAAIDAQAAAAAAAAAAAAAAAAABEBEhMf/aAAgBAgEBPxBIyEWcP//EACEQAQACAgICAgMAAAAAAAAAAAEAESExQVFhgRCxcZHh/9oACAEBAAE/EB0W0o5iQFbFh9MzG+dVxIZZldtV9QxMaYrPVkLlX1Wj9wQHcov8IcizfgHv3UtViKwhUo0oPuEF0xnPEENaX5+XWoHlhIZDiniAabJht4bjww0e38mgLKmKCscalxaFjBRndkdJx6l76DtbZ//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/水浒传/thumb-480.avif",
+              "format": "avif",
+              "bytes": 29603
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/水浒传/thumb-768.avif",
+              "format": "avif",
+              "bytes": 72682
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/水浒传/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 127053
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/水浒传/thumb-480.webp",
+              "format": "webp",
+              "bytes": 40502
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/水浒传/thumb-768.webp",
+              "format": "webp",
+              "bytes": 100792
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/水浒传/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 181280
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/水浒传/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 55745
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/水浒传/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 135840
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/水浒传/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 236816
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/水浒传/detail-960.avif",
+              "format": "avif",
+              "bytes": 111828
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/水浒传/detail-1024.avif",
+              "format": "avif",
+              "bytes": 127053
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/水浒传/detail-960.webp",
+              "format": "webp",
+              "bytes": 151898
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/水浒传/detail-1024.webp",
+              "format": "webp",
+              "bytes": 181280
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/水浒传/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 208780
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/水浒传/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 236816
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-活着",
+      "slug": "活着",
+      "source": "活着.png",
+      "sourceHash": "2c00b4be55d13f64d9c6d65280e24412c12ec144be3b707187baf32656112528",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《活着》文学封面设计作品",
+      "caption": "活着",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAAECAwQF/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAEDAv/aAAwDAQACEAMQAAAB9O6blptEEtATDnc3rvLsr//EABwQAAICAgMAAAAAAAAAAAAAAAESABECIRAgMP/aAAgBAQABBQLpkCTRfzcXxsTcY28//8QAFhEBAQEAAAAAAAAAAAAAAAAAABEg/9oACAEDAQE/AcRH/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEg/9oACAECAQE/AcVX/8QAGhAAAgIDAAAAAAAAAAAAAAAAABEgITAxQf/aAAgBAQAGPwKFD5kUtH//xAAeEAEAAQMFAQAAAAAAAAAAAAABABEhQRAgMDGRcf/aAAgBAQABPyHYQjPchGu3ighl0+hKrt9lg2Ugs+J//9oADAMBAAIAAwAAABCgJjDej//EABYRAAMAAAAAAAAAAAAAAAAAAAARIP/aAAgBAwEBPxCbH//EABYRAAMAAAAAAAAAAAAAAAAAAAARIP/aAAgBAgEBPxCSH//EAB8QAQACAQQDAQAAAAAAAAAAAAEAESEQMUFRIGGRwf/aAAgBAQABPxA1YeIoLpebiw6mL9P7qeBqwmDnbkx9igegjMlnvRlHAj1Jm1QhxvLVfdP/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/活着/thumb-480.avif",
+              "format": "avif",
+              "bytes": 11559
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/活着/thumb-768.avif",
+              "format": "avif",
+              "bytes": 30136
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/活着/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 63553
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/活着/thumb-480.webp",
+              "format": "webp",
+              "bytes": 14522
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/活着/thumb-768.webp",
+              "format": "webp",
+              "bytes": 46348
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/活着/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 95162
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/活着/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 27098
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/活着/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 79634
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/活着/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 151069
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/活着/detail-960.avif",
+              "format": "avif",
+              "bytes": 57056
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/活着/detail-1024.avif",
+              "format": "avif",
+              "bytes": 63553
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/活着/detail-960.webp",
+              "format": "webp",
+              "bytes": 77738
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/活着/detail-1024.webp",
+              "format": "webp",
+              "bytes": 95162
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/活着/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 131697
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/活着/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 151069
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-潮汐邮局",
+      "slug": "潮汐邮局",
+      "source": "潮汐邮局.png",
+      "sourceHash": "50de2c86a0ffb3a7fd1d76485997f6ae88e13cecfdf42293fc4330616f74f58d",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《潮汐邮局》文学封面设计作品",
+      "caption": "潮汐邮局",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwT/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAgH/2gAMAwEAAhADEAAAAfQxpnXXOzvMVNBZYKH/xAAaEAEAAwADAAAAAAAAAAAAAAABAAIRECFA/9oACAEBAAEFAuKmyx0uMHI23w//xAAWEQADAAAAAAAAAAAAAAAAAAAAIEH/2gAIAQMBAT8BIv8A/8QAFxEAAwEAAAAAAAAAAAAAAAAAABEgIf/aAAgBAgEBPwE1z//EABQQAQAAAAAAAAAAAAAAAAAAAED/2gAIAQEABj8CR//EABwQAAIDAAMBAAAAAAAAAAAAAAEhABARMEFRYf/aAAgBAQABPyGhMYFhEigdbJkz5Mt6fI9Dg3vi/9oADAMBAAIAAwAAABARZcdeP//EABcRAQADAAAAAAAAAAAAAAAAAAEAESD/2gAIAQMBAT8QSoJl/8QAFxEBAAMAAAAAAAAAAAAAAAAAAQARIP/aAAgBAgEBPxAbiZP/xAAcEAEAAwADAQEAAAAAAAAAAAABABEhIDFhQRD/2gAIAQEAAT8Q/LzQMqWQUm5DBIy9iAJ9jNoseyLQKPuxKthUqHiVKid4xh7A6ig3O4KaF8hHg98P/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/潮汐邮局/thumb-480.avif",
+              "format": "avif",
+              "bytes": 11616
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/潮汐邮局/thumb-768.avif",
+              "format": "avif",
+              "bytes": 44981
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/潮汐邮局/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 103387
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/潮汐邮局/thumb-480.webp",
+              "format": "webp",
+              "bytes": 14858
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/潮汐邮局/thumb-768.webp",
+              "format": "webp",
+              "bytes": 58218
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/潮汐邮局/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 144592
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/潮汐邮局/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 28399
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/潮汐邮局/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 90355
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/潮汐邮局/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 175484
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/潮汐邮局/detail-960.avif",
+              "format": "avif",
+              "bytes": 83395
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/潮汐邮局/detail-1024.avif",
+              "format": "avif",
+              "bytes": 103387
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/潮汐邮局/detail-960.webp",
+              "format": "webp",
+              "bytes": 101502
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/潮汐邮局/detail-1024.webp",
+              "format": "webp",
+              "bytes": 144592
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/潮汐邮局/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 153291
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/潮汐邮局/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 175484
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-灯下棋",
+      "slug": "灯下棋",
+      "source": "灯下棋.png",
+      "sourceHash": "2eba905db8c4419d07d93b02524166d2151d35e6c0c25b3bf8d68b48579b8b31",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《灯下棋》文学封面设计作品",
+      "caption": "灯下棋",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBQT/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAgMB/9oADAMBAAIQAxAAAAHIAAq3EADv0ubpzvBVk0jUjGsa/wD/xAAfEAACAgIBBQAAAAAAAAAAAAABAgMRABAEEhMgIkL/2gAIAQEAAQUC8ohcksfbbXEW3kQSLriComcLnwBeCSkzq9cD6//EABYRAQEBAAAAAAAAAAAAAAAAAAEQAP/aAAgBAwEBPwGkN//EABYRAQEBAAAAAAAAAAAAAAAAABABMf/aAAgBAgEBPwFuv//EAB4QAAEDBAMAAAAAAAAAAAAAAAEAECECERJRIEFh/9oACAEBAAY/AuVIXnTk6Vi99qXFIgBSsWlv/8QAHxAAAgIBBAMAAAAAAAAAAAAAAAERITEQQVFhIHGB/9oACAEBAAE/IdF4OWcj492WvUoafk+NfaJm18E2XYxqHVYRKyJO3JTidyXUJtOiYTJ//9oADAMBAAIAAwAAABCD0I+dX//EABoRAAICAwAAAAAAAAAAAAAAAAARASEQMUH/2gAIAQMBAT8QFTxCiuiTo//EABgRAQADAQAAAAAAAAAAAAAAAAEAEBEh/9oACAECAQE/EJvcp0RJ/8QAIxABAAIBBAIBBQAAAAAAAAAAAREhABAxQVFxwWGBobHh8P/aAAgBAQABPxBb03GDjvovqKbODn7Zv+3dh15NZnKjPL+pyoHnkXeQ7wxpLMtX6FHvBnwhbg1jRAI7v0ZBjL+MmgBVifV4iW4kCcBqBNn5/qydJHCgUe+MXC16vP/Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/灯下棋/thumb-480.avif",
+              "format": "avif",
+              "bytes": 14045
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/灯下棋/thumb-768.avif",
+              "format": "avif",
+              "bytes": 39126
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/灯下棋/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 74787
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/灯下棋/thumb-480.webp",
+              "format": "webp",
+              "bytes": 18086
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/灯下棋/thumb-768.webp",
+              "format": "webp",
+              "bytes": 53938
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/灯下棋/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 109362
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/灯下棋/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 30384
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/灯下棋/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 82161
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/灯下棋/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 156714
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/灯下棋/detail-960.avif",
+              "format": "avif",
+              "bytes": 64306
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/灯下棋/detail-1024.avif",
+              "format": "avif",
+              "bytes": 74787
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/灯下棋/detail-960.webp",
+              "format": "webp",
+              "bytes": 88588
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/灯下棋/detail-1024.webp",
+              "format": "webp",
+              "bytes": 109362
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/灯下棋/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 135701
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/灯下棋/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 156714
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-百年孤独",
+      "slug": "百年孤独",
+      "source": "百年孤独.png",
+      "sourceHash": "1df18a411e4f9dceb86d9436cb86051c112906a30d1ec18078bb8cdc2466a785",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《百年孤独》文学封面设计作品",
+      "caption": "百年孤独",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQX/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhADEAAAAeUUk510YnkDZXGGQallUy//xAAdEAACAgIDAQAAAAAAAAAAAAABAgAQEjIhIkEx/9oACAEBAAEFAr8GtHiDSuuFKVjtkaCQrQ+kzz//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAWEQADAAAAAAAAAAAAAAAAAAAAICH/2gAIAQIBAT8BWn//xAAbEAACAwADAAAAAAAAAAAAAAABEAARISAiYf/aAAgBAQAGPwJ3C8Nwv19hcwU9PL//xAAeEAEAAQUBAAMAAAAAAAAAAAABEQAQITFRQWGR8P/aAAgBAQABPyG8JqhxX5lvaIvsU8MufIrVtWXs7cjpPHVELACAsE6o4zD8FQkjPba6ybanuv/aAAwDAQACAAMAAAAQlHBwVF//xAAYEQACAwAAAAAAAAAAAAAAAAAAECFBUf/aAAgBAwEBPxB0ow//xAAXEQEBAQEAAAAAAAAAAAAAAAARAQAQ/9oACAECAQE/ENeVtNcJd//EAB8QAQACAQQDAQAAAAAAAAAAAAEAESEQMVFhQXGB0f/aAAgBAQABPxClFBQ86mPPfYU/I8dptgsP3xoZAtHPEGgACwYvqGPJpQsMRWRPeiJQSIBjLDfqX3N94zGFV0PYlIBeoaIgFrsRreH219j2IBdik+acircvUsVV9RPkVvF9z//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/百年孤独/thumb-480.avif",
+              "format": "avif",
+              "bytes": 13119
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/百年孤独/thumb-768.avif",
+              "format": "avif",
+              "bytes": 30626
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/百年孤独/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 57162
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/百年孤独/thumb-480.webp",
+              "format": "webp",
+              "bytes": 17390
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/百年孤独/thumb-768.webp",
+              "format": "webp",
+              "bytes": 44872
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/百年孤独/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 91564
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/百年孤独/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 29791
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/百年孤独/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 77625
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/百年孤独/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 146518
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/百年孤独/detail-960.avif",
+              "format": "avif",
+              "bytes": 48317
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/百年孤独/detail-1024.avif",
+              "format": "avif",
+              "bytes": 57162
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/百年孤独/detail-960.webp",
+              "format": "webp",
+              "bytes": 74142
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/百年孤独/detail-1024.webp",
+              "format": "webp",
+              "bytes": 91564
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/百年孤独/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 126707
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/百年孤独/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 146518
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-秋收以后",
+      "slug": "秋收以后",
+      "source": "秋收以后.png",
+      "sourceHash": "858b807fa111b48ce6e41f846ae88dcce1461f11d1b721d1089436f558bb6931",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《秋收以后》文学封面设计作品",
+      "caption": "秋收以后",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAwQFAAEC/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQIAA//aAAwDAQACEAMQAAABYnit87SaPpYlecehz0Mkq5hdHdJtv//EAB8QAAICAgIDAQAAAAAAAAAAAAECAAMQEhEiBBMUMf/aAAgBAQABBQK20Vze20rTbF3EPNtqIEXBHpvDbDCL9Fo8bUqpGKE0rPPHadoWM/M//8QAFxEBAAMAAAAAAAAAAAAAAAAAEAERMf/aAAgBAwEBPwHSCj//xAAYEQADAQEAAAAAAAAAAAAAAAAAEBEBMf/aAAgBAgEBPwHhTVV//8QAIRAAAgIBAgcAAAAAAAAAAAAAAAECESEQICIyM1FhcYH/2gAIAQEABj8C7spN/DqUVOn5R7ZS2XHOrk+U4ZyRmbeiMb//xAAfEAEAAwACAgMBAAAAAAAAAAABABEhEEExcWGRsdH/2gAIAQEAAT8hNry+CfWpghtbva8AT2Egx5+8samDZ8kMXBG2qw74sK06/IFk3+JfFC7dZt7Srm9Q0X472IMyDUptYNm1x//aAAwDAQACAAMAAAAQsS8Fz2//xAAZEQADAAMAAAAAAAAAAAAAAAAAAREQITH/2gAIAQMBAT8Q2wlClwopWP/EABoRAAIDAQEAAAAAAAAAAAAAAAERABAxIWH/2gAIAQIBAT8Q4PsLbEO7RY1//8QAJRABAAIBAwMDBQAAAAAAAAAAAQARITFBUWFxgZGx0RChweHx/9oACAEBAAE/EAtKV26dWF2j2Tu/MpWcBAa6DYqfJ+SJtOkL2NvQlRIau65foxgj3sROT2uv4wPZxKzExBUmGmE4HvLDjpUCPIAPsRlnlevv6qFE62sDssFXJrnPtBr2Wxz8RwDVitahIbGRdJSWt0biz//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/秋收以后/thumb-480.avif",
+              "format": "avif",
+              "bytes": 20770
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/秋收以后/thumb-768.avif",
+              "format": "avif",
+              "bytes": 57332
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/秋收以后/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 104381
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/秋收以后/thumb-480.webp",
+              "format": "webp",
+              "bytes": 25546
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/秋收以后/thumb-768.webp",
+              "format": "webp",
+              "bytes": 70878
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/秋收以后/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 134204
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/秋收以后/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 42609
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/秋收以后/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 109613
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/秋收以后/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 195253
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/秋收以后/detail-960.avif",
+              "format": "avif",
+              "bytes": 92222
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/秋收以后/detail-1024.avif",
+              "format": "avif",
+              "bytes": 104381
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/秋收以后/detail-960.webp",
+              "format": "webp",
+              "bytes": 110642
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/秋收以后/detail-1024.webp",
+              "format": "webp",
+              "bytes": 134204
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/秋收以后/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 172235
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/秋收以后/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 195253
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-空椅子",
+      "slug": "空椅子",
+      "source": "空椅子.png",
+      "sourceHash": "3f223713bfb598c54f00a927cf042a4113e90433497b4891b012726f35923535",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《空椅子》文学封面设计作品",
+      "caption": "空椅子",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQT/xAAYAQADAQEAAAAAAAAAAAAAAAABAgQDBf/aAAwDAQACEAMQAAAB6gOfSJqMNm1XE7SdTxw6a05Y61n0/8QAHBAAAgIDAQEAAAAAAAAAAAAAAQIAEQMSIRAy/9oACAEBAAEFAvQb9boxqFhcCbmA7eJ9E0MYpL7kcrkLsZicsO7sLfSJxq7/AP/EABgRAAMBAQAAAAAAAAAAAAAAAAABMRAR/9oACAEDAQE/AcojjYof/8QAGxEAAgMAAwAAAAAAAAAAAAAAAAIBESESMUH/2gAIAQIBAT8BPDIyhu8IZViB65Yf/8QAIhAAAQMCBgMAAAAAAAAAAAAAAAERIQIQICIxMkJRYYGR/9oACAEBAAY/AsTCsNqpmRUQjbaoezEdEqSeD2cfhUOf/8QAHhAAAQQDAQEBAAAAAAAAAAAAAQARITFBUWEQcYH/2gAIAQEAAT8h9MWGZ49kZlaUKM20BG3jAqscjvyIzbv+IRSoBN3ZVbDKMKmCCMUgoyZWUY4CFOzUEjiBcfFFi7yFIdF//9oADAMBAAIAAwAAABB/e4pzv//EABgRAAMBAQAAAAAAAAAAAAAAAAABESEx/9oACAEDAQE/EBt1Q1LYc19G+48Lin//xAAbEQEAAgMBAQAAAAAAAAAAAAABABEhMfBB4f/aAAgBAgEBPxCAWXcy0t3kqo0JbAXR2ogqY+T/xAAfEAEAAwADAAIDAAAAAAAAAAABABEhMUFREHGhscH/2gAIAQEAAT8Q+ONm8UuBxvHyA7QpDqYiZadpK2PD2zV45+5hmlLopXh/WAABQHAQ/dt6uJyKBZQ0p1PLiDaC76iOrAlLvuJeYA9yj4uAMucDj1y+GIa1XsGrQLg/un5ivrVb3ZEquhAn/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/空椅子/thumb-480.avif",
+              "format": "avif",
+              "bytes": 18503
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/空椅子/thumb-768.avif",
+              "format": "avif",
+              "bytes": 62786
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/空椅子/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 124753
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/空椅子/thumb-480.webp",
+              "format": "webp",
+              "bytes": 25804
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/空椅子/thumb-768.webp",
+              "format": "webp",
+              "bytes": 81950
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/空椅子/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 172756
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/空椅子/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 43291
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/空椅子/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 115166
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/空椅子/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 208324
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/空椅子/detail-960.avif",
+              "format": "avif",
+              "bytes": 106122
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/空椅子/detail-1024.avif",
+              "format": "avif",
+              "bytes": 124753
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/空椅子/detail-960.webp",
+              "format": "webp",
+              "bytes": 135878
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/空椅子/detail-1024.webp",
+              "format": "webp",
+              "bytes": 172756
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/空椅子/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 184105
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/空椅子/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 208324
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-竹窗来信",
+      "slug": "竹窗来信",
+      "source": "竹窗来信.png",
+      "sourceHash": "f99880844e9aff4148942bfcfe8bc3b462147949b7e7c361d41f14bd2c115f62",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《竹窗来信》文学封面设计作品",
+      "caption": "竹窗来信",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAECA//EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/aAAwDAQACEAMQAAAB2TM52JYzFzFFk4jmNwB//8QAHhAAAQMFAQEAAAAAAAAAAAAAAgABEQMQEiExMkL/2gAIAQEAAQUC3NPtokmgSllLJtkzSeLLFl9D7sNTYlkVt5U+2//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABsQAAIDAQEBAAAAAAAAAAAAAAABAhAhgREx/9oACAEBAAY/Ang+XpI+0yVslb9ix41b0fL/AP/EAB8QAAICAgIDAQAAAAAAAAAAAAERACEQMUFhcaGxUf/aAAgBAQABPyF+H/ZfhrJyMCKOpxMCpco1XvUIIF0IgnqXO9KASTqD1CfDkgsXQgiw4BvK8AOJ6Hxn/9oADAMBAAIAAwAAABCjg5x77//EABkRAAEFAAAAAAAAAAAAAAAAAAEQESAxQf/aAAgBAwEBPxDYOaT/xAAZEQADAAMAAAAAAAAAAAAAAAAAEBEBIUH/2gAIAQIBAT8Q4RXJpf/EACAQAAICAgICAwAAAAAAAAAAAAERACExQRBhUfBxobH/2gAIAQEAAT8QVcx17hEog9rqLghwIwb2e4bDD4QwZeQwGfiA9B/SFIQZAX5gPID+o4zsW3pKEKlQLiD0rM93rlvui0i8uOrAI9b51t+D3zY5/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/竹窗来信/thumb-480.avif",
+              "format": "avif",
+              "bytes": 17401
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/竹窗来信/thumb-768.avif",
+              "format": "avif",
+              "bytes": 61587
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/竹窗来信/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 117931
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/竹窗来信/thumb-480.webp",
+              "format": "webp",
+              "bytes": 25710
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/竹窗来信/thumb-768.webp",
+              "format": "webp",
+              "bytes": 86108
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/竹窗来信/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 180440
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/竹窗来信/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 43123
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/竹窗来信/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 118066
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/竹窗来信/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 220023
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/竹窗来信/detail-960.avif",
+              "format": "avif",
+              "bytes": 102860
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/竹窗来信/detail-1024.avif",
+              "format": "avif",
+              "bytes": 117931
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/竹窗来信/detail-960.webp",
+              "format": "webp",
+              "bytes": 142970
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/竹窗来信/detail-1024.webp",
+              "format": "webp",
+              "bytes": 180440
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/竹窗来信/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 190899
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/竹窗来信/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 220023
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-红楼梦",
+      "slug": "红楼梦",
+      "source": "红楼梦.png",
+      "sourceHash": "eae551e0abcd73331c7edcff9f1ec3539003dad75beef5025e2b914afaa5f7f4",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《红楼梦》文学封面设计作品",
+      "caption": "红楼梦",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAgMEAQD/xAAXAQEBAQEAAAAAAAAAAAAAAAACAAED/9oADAMBAAIQAxAAAAEWDx7XsXuGUTGbnKfCNBlKws3D/8QAHxAAAgEDBQEAAAAAAAAAAAAAAQIAERIxAxAhMjMi/9oACAEBAAEFAjcpU3ROsUCMLCvQZIlPjQ86cxsaPnLY3JXELloq0g2//8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAwEBPwFf/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAHRAAAQQCAwAAAAAAAAAAAAAAEAABICECERIiUf/aAAgBAQAGPwL2FreIcWmgx4nrD//EAB4QAAICAgMBAQAAAAAAAAAAAAERACEQQVFhcTGB/9oACAEBAAE/IStEQCwgIMFUzMWfsJcFuHVccKjMOEJyCEWbwSgV3Xj3GDtvqAhA4xTCu4P3sz4GP//aAAwDAQACAAMAAAAQAxk1y3//xAAYEQEBAQEBAAAAAAAAAAAAAAABABEQMf/aAAgBAwEBPxAUn2zhrN//xAAYEQACAwAAAAAAAAAAAAAAAAAQMQABYf/aAAgBAgEBPxDDbiH/xAAgEAEAAgEEAwEBAAAAAAAAAAABABEhEDFBUWFxoYGx/9oACAEBAAE/EKsX4Z4Z3OSVD3KjHfDGCESoMSYzICkupYcu35MGgXF9TNVvhzFvcKfZms6rgl8cy3eh/kW72+tLGd/qVzWW1ukAZQANEFo5cxJl57J8Wn//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/红楼梦/thumb-480.avif",
+              "format": "avif",
+              "bytes": 20723
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/红楼梦/thumb-768.avif",
+              "format": "avif",
+              "bytes": 60263
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红楼梦/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 118598
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/红楼梦/thumb-480.webp",
+              "format": "webp",
+              "bytes": 27386
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/红楼梦/thumb-768.webp",
+              "format": "webp",
+              "bytes": 82778
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红楼梦/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 166878
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/红楼梦/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 39659
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/红楼梦/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 111228
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红楼梦/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 204933
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/红楼梦/detail-960.avif",
+              "format": "avif",
+              "bytes": 99950
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红楼梦/detail-1024.avif",
+              "format": "avif",
+              "bytes": 118598
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/红楼梦/detail-960.webp",
+              "format": "webp",
+              "bytes": 135810
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红楼梦/detail-1024.webp",
+              "format": "webp",
+              "bytes": 166878
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/红楼梦/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 179881
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红楼梦/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 204933
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-红高粱家族",
+      "slug": "红高粱家族",
+      "source": "红高粱家族.png",
+      "sourceHash": "d50d996f6f9ba0bf9329dd3c83061c08fe8dd8ad7bf9aab4c4483a91e9e4a676",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《红高粱家族》文学封面设计作品",
+      "caption": "红高粱家族",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwT/xAAXAQEBAQEAAAAAAAAAAAAAAAACAQQD/9oADAMBAAIQAxAAAAHgTB3gnZ5YtIaY1yTzt6RLAFP/xAAeEAABAwQDAAAAAAAAAAAAAAABAAIQERIxMiAzQf/aAAgBAQABBQKMqhHB3XLtNkEcx7DW3ItIn//EABoRAAEFAQAAAAAAAAAAAAAAAAEAAhARIUH/2gAIAQMBAT8BcLFww8RWjY//xAAWEQADAAAAAAAAAAAAAAAAAAABECD/2gAIAQIBAT8BRj//xAAaEAACAgMAAAAAAAAAAAAAAAACIAAQITBh/9oACAEBAAY/AnFB09mb/8QAHBABAAIDAQEBAAAAAAAAAAAAAQAxEBEhYUHB/9oACAEBAAE/IV3EDrFhIKXUOXGvMDr+wZuNxGoRS4tPpFLMjkAe+CVLP//aAAwDAQACAAMAAAAQhfrGL+//xAAbEQEBAAEFAAAAAAAAAAAAAAABABARITFRgf/aAAgBAwEBPxAO5Ku7eK5MGgMf/8QAGhEAAgIDAAAAAAAAAAAAAAAAAREAECExQf/aAAgBAgEBPxAFFTUDtMHFf//EAB8QAQACAgICAwAAAAAAAAAAAAEAESExQVEQYXGRof/aAAgBAQABPxAHd656iGN9dx0FAdBKlRnluC3APyEw3asmvAUKtW9n64lGFy5qFjrO+JW1Feom0xQMnzLCq4nuXZc25lsncJaNm5VfQxysIPgDyVcXpT3Xgn//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/红高粱家族/thumb-480.avif",
+              "format": "avif",
+              "bytes": 27470
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/红高粱家族/thumb-768.avif",
+              "format": "avif",
+              "bytes": 61192
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红高粱家族/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 104961
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/红高粱家族/thumb-480.webp",
+              "format": "webp",
+              "bytes": 34844
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/红高粱家族/thumb-768.webp",
+              "format": "webp",
+              "bytes": 83694
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红高粱家族/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 157534
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/红高粱家族/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 50829
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/红高粱家族/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 123618
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红高粱家族/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 217399
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/红高粱家族/detail-960.avif",
+              "format": "avif",
+              "bytes": 93367
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红高粱家族/detail-1024.avif",
+              "format": "avif",
+              "bytes": 104961
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/红高粱家族/detail-960.webp",
+              "format": "webp",
+              "bytes": 129402
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红高粱家族/detail-1024.webp",
+              "format": "webp",
+              "bytes": 157534
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/红高粱家族/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 191721
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/红高粱家族/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 217399
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-老人与海",
+      "slug": "老人与海",
+      "source": "老人与海.png",
+      "sourceHash": "d261c8ef71a50c0fef94cee6452f66dda3e80bd39c93f4a8be4fb74b73c6d3b2",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《老人与海》文学封面设计作品",
+      "caption": "老人与海",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAEEBQID/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDAP/aAAwDAQACEAMQAAAB00EnbTGjMuy86FlB1c/XiygDD//EAB4QAAICAgIDAAAAAAAAAAAAAAECABARFAQhEhMx/9oACAEBAAEFAs95EBzWO8T5Wyk2Umyk2lgBYvx/EUr+pGdmtmBF/wD/xAAYEQACAwAAAAAAAAAAAAAAAAABEAAREv/aAAgBAwEBPwFWZov/xAAYEQEAAwEAAAAAAAAAAAAAAAABAAIQE//aAAgBAgEBPwHGtScyBn//xAAfEAAABQQDAAAAAAAAAAAAAAAAARAhQRESIDECMmH/2gAIAQEABj8CRspEiRoxQhW5vVbtyDmpFbqcP//EAB8QAAICAgIDAQAAAAAAAAAAAAERACEQYUGRIDFRcf/aAAgBAQABPyFKO5u4cADJjFmi8gGAAEKxr6zV1mrrLeCLKzB0Y5QdYRkQbvwT2McpAovrw//aAAwDAQACAAMAAAAQdrhKH3//xAAYEQEBAAMAAAAAAAAAAAAAAAABEBEhQf/aAAgBAwEBPxDcHMkl5P/EABgRAQEBAQEAAAAAAAAAAAAAAAEQIREx/9oACAECAQE/EMi3GIeps//EACEQAQABBAICAwEAAAAAAAAAAAERACExURBBYdGhwfDx/9oACAEBAAE/EIQ7hIeKQBRDA+KDkTCcJwZiMdUQBATFoiowg0cHYH75r+e90OfHD3TChezB7o8l8BSMBEwXHRGahtG3gjBbm51W3W82bvfBmrEEYFF9Z5M1/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/老人与海/thumb-480.avif",
+              "format": "avif",
+              "bytes": 12714
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/老人与海/thumb-768.avif",
+              "format": "avif",
+              "bytes": 43358
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/老人与海/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 93071
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/老人与海/thumb-480.webp",
+              "format": "webp",
+              "bytes": 16790
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/老人与海/thumb-768.webp",
+              "format": "webp",
+              "bytes": 51406
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/老人与海/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 112660
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/老人与海/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 29901
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/老人与海/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 85879
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/老人与海/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 163024
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/老人与海/detail-960.avif",
+              "format": "avif",
+              "bytes": 80642
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/老人与海/detail-1024.avif",
+              "format": "avif",
+              "bytes": 93071
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/老人与海/detail-960.webp",
+              "format": "webp",
+              "bytes": 88436
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/老人与海/detail-1024.webp",
+              "format": "webp",
+              "bytes": 112660
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/老人与海/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 141833
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/老人与海/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 163024
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-芦花渡",
+      "slug": "芦花渡",
+      "source": "芦花渡.png",
+      "sourceHash": "ba323228013a3e16ca28e27d0c4066f988467acb3f478f3a4b10ea99b488bc86",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《芦花渡》文学封面设计作品",
+      "caption": "芦花渡",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAgEDAP/EABYBAQEBAAAAAAAAAAAAAAAAAAABA//aAAwDAQACEAMQAAAB35LPfOawNzSsdEGhS00p/8QAGhAAAgIDAAAAAAAAAAAAAAAAAAEREhAgMf/aAAgBAQABBQLSjKlSpJLJZI+5fctaf//EABYRAQEBAAAAAAAAAAAAAAAAABEAIP/aAAgBAwEBPwFnP//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABcQAAMBAAAAAAAAAAAAAAAAAAAgMUD/2gAIAQEABj8CSlx//8QAHxAAAgEEAgMAAAAAAAAAAAAAAAERECExYVGhQYHx/9oACAEBAAE/IaLdF8JYr9BSvPQ9iXJuOYexKCXulzwYsUwMleXRjP/aAAwDAQACAAMAAAAQp0gd8F//xAAXEQEBAQEAAAAAAAAAAAAAAAARAAEQ/9oACAEDAQE/EBCMjO//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/EF//xAAfEAEAAgICAgMAAAAAAAAAAAABABEhMUFhEJFRcYH/2gAIAQEAAT8Q58AWlUSmtxOUV3C2bjqRFHXdJW4itwvc78+Qh6iLlMbZxuDEVGW7jWXOqhbbFOB5YF7qXoV9xHB7gXoVquGB+zSK95eJ/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/芦花渡/thumb-480.avif",
+              "format": "avif",
+              "bytes": 24623
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/芦花渡/thumb-768.avif",
+              "format": "avif",
+              "bytes": 78547
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/芦花渡/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 144969
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/芦花渡/thumb-480.webp",
+              "format": "webp",
+              "bytes": 33402
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/芦花渡/thumb-768.webp",
+              "format": "webp",
+              "bytes": 109650
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/芦花渡/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 222846
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/芦花渡/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 45315
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/芦花渡/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 130498
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/芦花渡/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 242203
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/芦花渡/detail-960.avif",
+              "format": "avif",
+              "bytes": 127515
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/芦花渡/detail-1024.avif",
+              "format": "avif",
+              "bytes": 144969
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/芦花渡/detail-960.webp",
+              "format": "webp",
+              "bytes": 174002
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/芦花渡/detail-1024.webp",
+              "format": "webp",
+              "bytes": 222846
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/芦花渡/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 211052
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/芦花渡/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 242203
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-裁缝的雨季",
+      "slug": "裁缝的雨季",
+      "source": "裁缝的雨季.png",
+      "sourceHash": "ace09b3eab2b6255d6292f5684adc7563a88e11c909d896dc1113c3b831ad82e",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《裁缝的雨季》文学封面设计作品",
+      "caption": "裁缝的雨季",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAMBAgT/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAAfSGjRk6IltFCcO4VP/EABwQAQACAgMBAAAAAAAAAAAAAAEAAhEhEiAiMP/aAAgBAQABBQL4o54sB7t8Q2S5pKyh5//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABwQAAEDBQAAAAAAAAAAAAAAAAABIDEQITAyYf/aAAgBAQAGPwLDJsJd8KztP//EACAQAQACAQIHAAAAAAAAAAAAAAEAESEQUSAwMUFxgaH/2gAIAQEAAT8h5KklROkKfCCUvH3jqriGriod9BW94soL9pQN5//aAAwDAQACAAMAAAAQ9x/87a//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/EF//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/EF//xAAfEAEBAAIBBAMAAAAAAAAAAAABEQAhMRAgQVEwYeH/2gAIAQEAAT8QyfAtyAemCFV0/cUg2p3rElQBPH3mkUix56SC8Yi+8av8GtnCltG1bc//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/裁缝的雨季/thumb-480.avif",
+              "format": "avif",
+              "bytes": 12492
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/裁缝的雨季/thumb-768.avif",
+              "format": "avif",
+              "bytes": 32700
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/裁缝的雨季/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 78111
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/裁缝的雨季/thumb-480.webp",
+              "format": "webp",
+              "bytes": 16978
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/裁缝的雨季/thumb-768.webp",
+              "format": "webp",
+              "bytes": 59136
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/裁缝的雨季/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 115574
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/裁缝的雨季/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 30286
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/裁缝的雨季/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 89961
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/裁缝的雨季/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 168355
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/裁缝的雨季/detail-960.avif",
+              "format": "avif",
+              "bytes": 58531
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/裁缝的雨季/detail-1024.avif",
+              "format": "avif",
+              "bytes": 78111
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/裁缝的雨季/detail-960.webp",
+              "format": "webp",
+              "bytes": 101016
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/裁缝的雨季/detail-1024.webp",
+              "format": "webp",
+              "bytes": 115574
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/裁缝的雨季/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 147266
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/裁缝的雨季/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 168355
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-西游记",
+      "slug": "西游记",
+      "source": "西游记.png",
+      "sourceHash": "21ca8563a01796f3c1bc0307b43753abea6214d74ef632cbc600574960e2aa8b",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《西游记》文学封面设计作品",
+      "caption": "西游记",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAIDAQQF/8QAGAEAAwEBAAAAAAAAAAAAAAAAAAECAwT/2gAMAwEAAhADEAAAAenN58+82bCd0eblQFTGlMrfObgr/8QAHBAAAgEFAQAAAAAAAAAAAAAAAAERAhASICED/9oACAEBAAEFAuDMiR6tadvJkTZ+o62yW7f/xAAXEQADAQAAAAAAAAAAAAAAAAAAARAS/9oACAEDAQE/AVFMGD//xAAWEQEBAQAAAAAAAAAAAAAAAAABECD/2gAIAQIBAT8BY4//xAAWEAADAAAAAAAAAAAAAAAAAAAgIUD/2gAIAQEABj8CkQf/xAAcEAACAgMBAQAAAAAAAAAAAAABEQAxECFRQWH/2gAIAQEAAT8hVFARUKvR1A5UAtjPuE7ya1GF5bsZQheDHn7LZchsGbdz/9oADAMBAAIAAwAAABCASoFs7//EABoRAAICAwAAAAAAAAAAAAAAAAABEBExQWH/2gAIAQMBAT8QhbUJ3kXZ/8QAFhEBAQEAAAAAAAAAAAAAAAAAECEA/9oACAECAQE/EMip/8QAIBABAAICAgIDAQAAAAAAAAAAAQARITFBURBxYYGR8P/aAAgBAQABPxCosJbwOXMr3/VCciJ3HC+6iq53GVtb+zPEQUb782tyrEbhbO7POOooyrHLKtqPkjQh3xHqFexa/UR2YtjZ6h2VOjEtBUppuf/Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/西游记/thumb-480.avif",
+              "format": "avif",
+              "bytes": 13623
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/西游记/thumb-768.avif",
+              "format": "avif",
+              "bytes": 41851
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/西游记/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 89100
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/西游记/thumb-480.webp",
+              "format": "webp",
+              "bytes": 16160
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/西游记/thumb-768.webp",
+              "format": "webp",
+              "bytes": 51230
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/西游记/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 109020
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/西游记/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 29625
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/西游记/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 85035
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/西游记/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 160165
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/西游记/detail-960.avif",
+              "format": "avif",
+              "bytes": 75142
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/西游记/detail-1024.avif",
+              "format": "avif",
+              "bytes": 89100
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/西游记/detail-960.webp",
+              "format": "webp",
+              "bytes": 86868
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/西游记/detail-1024.webp",
+              "format": "webp",
+              "bytes": 109020
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/西游记/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 140494
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/西游记/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 160165
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-边城",
+      "slug": "边城",
+      "source": "边城.png",
+      "sourceHash": "f1db48efeba92babdc556de6214e6200f7edb4900316c31e402994eb9ee0ba5c",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《边城》文学封面设计作品",
+      "caption": "边城",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/9oADAMBAAIQAxAAAAHoZ7jBjzdPEm1yBVVwyU1QBX//xAAcEAEAAQUBAQAAAAAAAAAAAAABEQACEBIgIUH/2gAIAQEAAQUCrRW7C4StGU9jDZPP0nv/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAZEAACAwEAAAAAAAAAAAAAAAAAIAEhMTD/2gAIAQEABj8CLkpcTev/xAAbEAADAQEBAQEAAAAAAAAAAAAAAREhMSAQQf/aAAgBAQABPyEf4ES60sxHWQy6W4JaNqVR9K1RMutv5J15d4NHff8A/9oADAMBAAIAAwAAABD+i/wT3//EABcRAQEBAQAAAAAAAAAAAAAAAAEAESD/2gAIAQMBAT8QSS14/8QAFxEAAwEAAAAAAAAAAAAAAAAAARARIP/aAAgBAgEBPxBQY//EAB0QAQADAAIDAQAAAAAAAAAAAAEAESEQMUFRcWH/2gAIAQEAAT8QXGi2EFEaj0w2LZ6i/k1PdwFiVsKuIp2sXSUJxChPHyNsjRSNTQ1WRi/xFyJZFoADoXJ55CZbZllwC7Z43g7jydz/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/边城/thumb-480.avif",
+              "format": "avif",
+              "bytes": 16481
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/边城/thumb-768.avif",
+              "format": "avif",
+              "bytes": 40293
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/边城/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 71998
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/边城/thumb-480.webp",
+              "format": "webp",
+              "bytes": 20924
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/边城/thumb-768.webp",
+              "format": "webp",
+              "bytes": 56320
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/边城/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 109844
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/边城/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 35153
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/边城/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 93176
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/边城/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 169497
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/边城/detail-960.avif",
+              "format": "avif",
+              "bytes": 63134
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/边城/detail-1024.avif",
+              "format": "avif",
+              "bytes": 71998
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/边城/detail-960.webp",
+              "format": "webp",
+              "bytes": 90204
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/边城/detail-1024.webp",
+              "format": "webp",
+              "bytes": 109844
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/边城/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 148979
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/边城/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 169497
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-银杏钟",
+      "slug": "银杏钟",
+      "source": "银杏钟.png",
+      "sourceHash": "e8611980f4fd242e1ee1a1e08bde08c7a08733b9dd38b24b606de5e1d9f76cfd",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《银杏钟》文学封面设计作品",
+      "caption": "银杏钟",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAQIAAwQF/8QAGAEAAwEBAAAAAAAAAAAAAAAAAQIDBAD/2gAMAwEAAhADEAAAAcfWxbYNYjyVOGjLrzakpUEiRlZSOP8A/8QAHRAAAgIDAAMAAAAAAAAAAAAAAQIAAxASMSBBQv/aAAgBAQABBQJF3ZECCKusodVAsU5+ZTYVay0ufUHcjvj/AP/EABcRAAMBAAAAAAAAAAAAAAAAAAEQEQL/2gAIAQMBAT8BxHTH/8QAGBEAAgMAAAAAAAAAAAAAAAAAEBEBAxL/2gAIAQIBAT8BsZzDZ//EABwQAAICAgMAAAAAAAAAAAAAAAABEBExYSEwMv/aAAgBAQAGPwKilD2O+GelOIp4Ndv/xAAfEAEAAQMFAQEAAAAAAAAAAAABEQAQMSAhQVGRYaH/2gAIAQEAAT8hUTXqR7sGxylo+cjmsF6X5fWbGG3/AJSTdOIVJ3mbYNGDQMMlv//aAAwDAQACAAMAAAAQIASGdU//xAAaEQACAgMAAAAAAAAAAAAAAAAAARARITFB/9oACAEDAQE/EERXeYZqRw//xAAZEQADAAMAAAAAAAAAAAAAAAAAAREQIUH/2gAIAQIBAT8QZ3JoojgZ/8QAIBAAAgIBBQADAAAAAAAAAAAAAREAIUEQMVFhcSChsf/aAAgBAQABPxA+KdknA5gsG8u+gFkKbsmWQgYNiE0eeKfsccADmab9up7CGSdI/YRNOrSrvmBoE4wdLQ17fC4BzBM6EFQRp//Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/银杏钟/thumb-480.avif",
+              "format": "avif",
+              "bytes": 11662
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/银杏钟/thumb-768.avif",
+              "format": "avif",
+              "bytes": 27046
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/银杏钟/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 52828
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/银杏钟/thumb-480.webp",
+              "format": "webp",
+              "bytes": 13142
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/银杏钟/thumb-768.webp",
+              "format": "webp",
+              "bytes": 32084
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/银杏钟/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 66574
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/银杏钟/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 26108
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/银杏钟/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 69283
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/银杏钟/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 131109
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/银杏钟/detail-960.avif",
+              "format": "avif",
+              "bytes": 44656
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/银杏钟/detail-1024.avif",
+              "format": "avif",
+              "bytes": 52828
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/银杏钟/detail-960.webp",
+              "format": "webp",
+              "bytes": 54970
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/银杏钟/detail-1024.webp",
+              "format": "webp",
+              "bytes": 66574
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/银杏钟/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 114265
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/银杏钟/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 131109
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-雪线以南",
+      "slug": "雪线以南",
+      "source": "雪线以南.png",
+      "sourceHash": "64a155e1446002fcb6c9cf0c9379fe193c00d262ee96a126629c960f2c430883",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《雪线以南》文学封面设计作品",
+      "caption": "雪线以南",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAgH/2gAMAwEAAhADEAAAAdRlVkJJIaWLRyYp6uarZ//EABsQAAICAwEAAAAAAAAAAAAAAAABAhEDEBIg/9oACAEBAAEFAtWi90V6Ss4Y1GK4Q3HGSzjbk3lk/H//xAAXEQEAAwAAAAAAAAAAAAAAAAAAERIg/9oACAEDAQE/AcWS/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAGhAAAgIDAAAAAAAAAAAAAAAAACEBECAwUf/aAAgBAQAGPwLe5tQM5h//xAAfEAACAgIBBQAAAAAAAAAAAAAAARExIVEQIEFhcYH/2gAIAQEAAT8hK4oyvPMNENdTKIXcwViEi8sTZedDNROGllE/g98//9oADAMBAAIAAwAAABC+7/xDz//EABgRAQEAAwAAAAAAAAAAAAAAAAEAIDFR/9oACAEDAQE/EMHiU7v/xAAYEQEBAQEBAAAAAAAAAAAAAAABABEQQf/aAAgBAgEBPxDulj7AF//EACAQAQACAwACAgMAAAAAAAAAAAEAESExQRBRgZGhseH/2gAIAQEAAT8Q7ForyDJlyXqChedMTs3NOGNYgKIMaxO+ezsTpli9P2hZ+za/EvBqeuStMrjL/IgRhil3FN4ZfAj0a/MVVUq7Xwbn/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/雪线以南/thumb-480.avif",
+              "format": "avif",
+              "bytes": 13339
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/雪线以南/thumb-768.avif",
+              "format": "avif",
+              "bytes": 59348
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/雪线以南/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 116560
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/雪线以南/thumb-480.webp",
+              "format": "webp",
+              "bytes": 18566
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/雪线以南/thumb-768.webp",
+              "format": "webp",
+              "bytes": 74494
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/雪线以南/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 181154
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/雪线以南/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 31156
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/雪线以南/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 98427
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/雪线以南/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 194728
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/雪线以南/detail-960.avif",
+              "format": "avif",
+              "bytes": 97355
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/雪线以南/detail-1024.avif",
+              "format": "avif",
+              "bytes": 116560
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/雪线以南/detail-960.webp",
+              "format": "webp",
+              "bytes": 128716
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/雪线以南/detail-1024.webp",
+              "format": "webp",
+              "bytes": 181154
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/雪线以南/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 168018
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/雪线以南/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 194728
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-风筝过站",
+      "slug": "风筝过站",
+      "source": "风筝过站.png",
+      "sourceHash": "405927e99e62d9a69397c399d28bac281cf3fb24c031bd0415b6fe58eba6c8d1",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《风筝过站》文学封面设计作品",
+      "caption": "风筝过站",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQT/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQP/2gAMAwEAAhADEAAAAe150xCOLOiMmgGbCowB/8QAGxAAAgIDAQAAAAAAAAAAAAAAAhEBEBIgITD/2gAIAQEAAQUCIlfcieh6SL8M4cS7/8QAFhEAAwAAAAAAAAAAAAAAAAAAABEg/9oACAEDAQE/ARz/AP/EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABkQAAIDAQAAAAAAAAAAAAAAAAAQITFBQP/aAAgBAQAGPwJ3BHBpr//EAB8QAQABAwQDAAAAAAAAAAAAAAERABAhIDFBUXGBof/aAAgBAQABPyH2bwpbFMJ2w0AEBF5Rh+1xc3LPVbEXF5NExTtgK44PJf8A/9oADAMBAAIAAwAAABDP09cd/wD/xAAYEQACAwAAAAAAAAAAAAAAAAAAAREgMf/aAAgBAwEBPxAUMr//xAAWEQEBAQAAAAAAAAAAAAAAAAABECD/2gAIAQIBAT8Qwk//xAAeEAEAAgIDAQEBAAAAAAAAAAABABEhMRBBYVFxwf/aAAgBAQABPxACWWtHCgWsTxSjH2VLVQAZT9ZUgPhGu4RlAgmsHeYNhSvLvg3LoBrR6gUC8AZ47idB6PJuWmQAUtqlf2AFEPK+Cf/Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/风筝过站/thumb-480.avif",
+              "format": "avif",
+              "bytes": 13912
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/风筝过站/thumb-768.avif",
+              "format": "avif",
+              "bytes": 34246
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/风筝过站/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 65427
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/风筝过站/thumb-480.webp",
+              "format": "webp",
+              "bytes": 17144
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/风筝过站/thumb-768.webp",
+              "format": "webp",
+              "bytes": 51706
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/风筝过站/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 101966
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/风筝过站/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 31075
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/风筝过站/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 85550
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/风筝过站/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 157124
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/风筝过站/detail-960.avif",
+              "format": "avif",
+              "bytes": 55704
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/风筝过站/detail-1024.avif",
+              "format": "avif",
+              "bytes": 65427
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/风筝过站/detail-960.webp",
+              "format": "webp",
+              "bytes": 78194
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/风筝过站/detail-1024.webp",
+              "format": "webp",
+              "bytes": 101966
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/风筝过站/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 138594
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/风筝过站/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 157124
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-骆驼祥子",
+      "slug": "骆驼祥子",
+      "source": "骆驼祥子.png",
+      "sourceHash": "997f47888f2b0628e63a75562646eab0d17be08e8bd3692e0e0b1cc450601f8d",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "《骆驼祥子》文学封面设计作品",
+      "caption": "骆驼祥子",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAwQAAQIF/8QAFwEBAQEBAAAAAAAAAAAAAAAAAgEEAP/aAAwDAQACEAMQAAABcpN3NoHrUl5L+LZZlWEpogXDkFD3/8QAHBAAAgIDAQEAAAAAAAAAAAAAAQIAEQMQEiIy/9oACAEBAAEFAoTQ6lxHPW1BJxtY0igDJe8d0w8Y/iAR/RqVP//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABcRAAMBAAAAAAAAAAAAAAAAAAEQICH/2gAIAQIBAT8BR2P/xAAfEAABAwQDAQAAAAAAAAAAAAABABAxERIgUSFBYaH/2gAIAQEABj8CaGocKBU7wv1gdIN6rRJlQuD9X//EACIQAQACAQMDBQAAAAAAAAAAAAEAESEQMUEgUcFhcYGh0f/aAAgBAQABPyGZCrnvQtxDhbHo5CTPHHvqw9d3xAKBXhBsHvo8m3xHKkaRDlLrTgMAEmBEJrP0uC/KP//aAAwDAQACAAMAAAAQJS/OYT//xAAXEQEBAQEAAAAAAAAAAAAAAAABEBEx/9oACAEDAQE/EB2Bk4T/xAAZEQEAAwEBAAAAAAAAAAAAAAABABARMSH/2gAIAQIBAT8QTH2lxXWJs//EACMQAQEAAgIBAwUBAAAAAAAAAAERACExQXEQUWGBkaGx0eH/2gAIAQEAAT8QMJLR0Yipwg+blso0O/nFGqlevWbuTCtIFnGb9doIp6GUZG7Lc9nlya7Zrt+X8wCOBT0pwT3sh7/7iespi7wSoDQdmTENtBeSJ41jCqPpxJzevrgwIAQUD785F+wPw3P/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/骆驼祥子/thumb-480.avif",
+              "format": "avif",
+              "bytes": 19709
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/骆驼祥子/thumb-768.avif",
+              "format": "avif",
+              "bytes": 60765
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/骆驼祥子/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 114643
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/骆驼祥子/thumb-480.webp",
+              "format": "webp",
+              "bytes": 28224
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/骆驼祥子/thumb-768.webp",
+              "format": "webp",
+              "bytes": 80230
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/骆驼祥子/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 153622
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/骆驼祥子/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 44674
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/骆驼祥子/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 117842
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/骆驼祥子/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 212545
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/骆驼祥子/detail-960.avif",
+              "format": "avif",
+              "bytes": 100376
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/骆驼祥子/detail-1024.avif",
+              "format": "avif",
+              "bytes": 114643
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/骆驼祥子/detail-960.webp",
+              "format": "webp",
+              "bytes": 124746
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/骆驼祥子/detail-1024.webp",
+              "format": "webp",
+              "bytes": 153622
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/骆驼祥子/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 187396
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/骆驼祥子/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 212545
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

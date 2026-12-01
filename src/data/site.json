@@ -1,0 +1,33 @@
+{
+  "title": "纸上旧书",
+  "description": "四十幅少色套印、图字合构的文学书籍封面。",
+  "language": "zh-CN",
+  "features": {
+    "download": true,
+    "share": true
+  },
+  "layout": {
+    "mode": "grid",
+    "batchSize": 24,
+    "maxOutputBytes": 300000000,
+    "thumbWidths": [
+      480,
+      768
+    ],
+    "detailWidths": [
+      960,
+      1440,
+      1920,
+      2560
+    ],
+    "quality": {
+      "avif": 55,
+      "webp": 78,
+      "jpeg": 84
+    }
+  },
+  "analytics": {
+    "enabled": false,
+    "provider": "umami"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "collections": [
+    {
+      "id": "works",
+      "title": "全部作品",
+      "description": "四十幅少色套印、图字合构的文学书籍封面。",
+      "order": 0
+    }
+  ]
+}
