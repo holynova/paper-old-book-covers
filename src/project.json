@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "纸上旧书",
+  "alternateName": "Paper Old Books",
+  "description": "四十幅少色套印、图字合构的文学书籍封面。",
+  "publisher": {
+    "@type": "Person",
+    "name": "holynova",
+    "url": "https://xiaosang.cc/"
+  },
+  "subjectOf": {
+    "@type": "WebPage",
+    "url": "https://xiaosang.cc/projects/paper-old-book-covers/"
+  },
+  "sameAs": "https://github.com/holynova/paper-old-book-covers"
+}
